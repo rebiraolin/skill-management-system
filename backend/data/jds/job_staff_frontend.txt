@@ -1,0 +1,18 @@
+Staff Frontend Engineer
+
+Department: Engineering
+We're looking for a Staff Frontend Engineer to set technical direction for
+our frontend platform, own our design system and performance strategy, and
+mentor senior engineers across product teams.
+
+Responsibilities:
+- Set frontend architecture direction across multiple product teams
+- Own the company-wide design system and component library strategy
+- Lead performance and accessibility initiatives
+- Mentor senior frontend engineers
+
+Requirements:
+- 7+ years of frontend engineering experience
+- Deep React/TypeScript expertise
+- Track record leading cross-team technical initiatives
+- Strong focus on performance and accessibility

@@ -1,0 +1,5948 @@
+{
+  "skills": [
+    {
+      "skill_key": "prog-fundamentals",
+      "label": "Programming Fundamentals",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "git",
+      "label": "Git & Version Control",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "agile",
+      "label": "Agile & Scrum",
+      "category": "Professional and delivery skills"
+    },
+    {
+      "skill_key": "json",
+      "label": "JSON & APIs",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "xml-xslt",
+      "label": "XML & XSLT",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "sql",
+      "label": "SQL Fundamentals",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "networking",
+      "label": "Networking Fundamentals",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "linux-fundamentals",
+      "label": "Linux Fundamentals",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "html-css",
+      "label": "HTML & CSS",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "javascript",
+      "label": "JavaScript (ES6+)",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "typescript",
+      "label": "TypeScript",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "python",
+      "label": "Python",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "csharp",
+      "label": "C#",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "java",
+      "label": "Java",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "go",
+      "label": "Go",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "php",
+      "label": "PHP",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "ruby",
+      "label": "Ruby",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "cpp",
+      "label": "C++",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "dart",
+      "label": "Dart",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "scala",
+      "label": "Scala",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "swift",
+      "label": "Swift",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "kotlin",
+      "label": "Kotlin",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "bash",
+      "label": "Bash/Shell",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "powershell",
+      "label": "PowerShell",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "functions-modularization",
+      "label": "Functions & Modularization",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "error-handling",
+      "label": "Error Handling & Debugging",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "oop",
+      "label": "Object-Oriented Programming",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "functional-programming",
+      "label": "Functional Programming",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "async-programming",
+      "label": "Asynchronous Programming",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "state-machines",
+      "label": "State Machines",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "dependency-management",
+      "label": "Dependency & Package Management",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "code-quality",
+      "label": "Code Quality & Refactoring",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "testing-basics",
+      "label": "Testing Basics",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "mvc",
+      "label": "MVC Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "mvvm",
+      "label": "MVVM Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "spa",
+      "label": "Single Page Applications (SPA)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "ssr",
+      "label": "Server-Side Rendering (SSR)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "rest",
+      "label": "RESTful Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "graphql-arch",
+      "label": "GraphQL Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "grpc",
+      "label": "gRPC / Protobufs",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "microservices",
+      "label": "Microservices Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "event-driven-arch",
+      "label": "Event-Driven Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "serverless-arch",
+      "label": "Serverless Architecture",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "responsive-design",
+      "label": "Responsive Design",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "accessibility-standards",
+      "label": "Accessibility Standards (WCAG)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "headless-cms",
+      "label": "Headless CMS Architecture",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "orm",
+      "label": "Object-Relational Mapping (ORM)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "odm",
+      "label": "Object-Document Mapping (ODM)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "api-design",
+      "label": "API Design (REST)",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "api-consumption",
+      "label": "Calling REST APIs (Client-side)",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "api-testing",
+      "label": "API Testing Concepts",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "distributed-sys",
+      "label": "Distributed Systems",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "systems-design",
+      "label": "Systems Design",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "tech-writing",
+      "label": "Technical Writing",
+      "category": "Professional and delivery skills"
+    },
+    {
+      "skill_key": "web-performance",
+      "label": "Web Performance Optimization",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "pwa",
+      "label": "Progressive Web Apps (PWA)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "micro-frontends",
+      "label": "Micro Frontends",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "api-gateway",
+      "label": "API Gateway Patterns",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "contract-testing",
+      "label": "Contract Testing",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "api-documentation",
+      "label": "API Documentation",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "component-architecture",
+      "label": "Component Architecture",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "dom-manipulation",
+      "label": "DOM Manipulation & Events",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "client-side-routing",
+      "label": "Client-Side Routing",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "form-validation",
+      "label": "Form Validation & User Input",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "browser-apis",
+      "label": "Browser APIs & Web Storage",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "css-architecture",
+      "label": "CSS Architecture & Layout",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "state-management-concept",
+      "label": "Client State Management",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "web-security-basics",
+      "label": "Web Security Basics",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "webhooks",
+      "label": "Webhooks & Async Notifications",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "dependency-injection",
+      "label": "Dependency Injection",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "middleware",
+      "label": "Middleware & Request Pipeline",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "routing",
+      "label": "Routing & Endpoint Design",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "authentication",
+      "label": "Authentication",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "authorization",
+      "label": "Authorization & RBAC",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "session-management",
+      "label": "Session Management",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "caching",
+      "label": "Caching Strategies",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "message-queueing",
+      "label": "Message Queueing",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "database-transactions",
+      "label": "Database Transactions",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "logging",
+      "label": "Logging & Auditing",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "configuration-management-app",
+      "label": "App Configuration Management",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "background-jobs",
+      "label": "Background Jobs & Workers",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "rate-limiting",
+      "label": "Rate Limiting & Throttling",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "idempotency",
+      "label": "Idempotency & Retry Strategies",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "ui-principles",
+      "label": "UI Principles & Patterns",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "wireframing",
+      "label": "Wireframing & Prototyping",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "prototyping",
+      "label": "Rapid Prototyping",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "design-systems",
+      "label": "Design Systems",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "version-control-workflows",
+      "label": "Branching & Code Review",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "ci-cd",
+      "label": "CI/CD Pipelines",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "iac",
+      "label": "Infrastructure as Code (IaC)",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "containerization",
+      "label": "Containerization",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "orchestration",
+      "label": "Container Orchestration",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "observability-ops",
+      "label": "Observability & Monitoring",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "incident-response",
+      "label": "Incident Response",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "cloud-fundamentals",
+      "label": "Cloud Computing Fundamentals",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "gitops",
+      "label": "GitOps",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "config-management",
+      "label": "Configuration Management",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "finops",
+      "label": "Cloud Cost Optimization (FinOps)",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "secret-management",
+      "label": "Secrets Management",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "service-mesh",
+      "label": "Service Mesh",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "blue-green-deployment",
+      "label": "Blue-Green & Canary Deployments",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "load-balancing",
+      "label": "Load Balancing & Auto-Scaling",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "log-aggregation",
+      "label": "Log Aggregation",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "distributed-tracing",
+      "label": "Distributed Tracing",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "container-registry",
+      "label": "Container Registry",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "data-modeling",
+      "label": "Data Modeling",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "nosql-db",
+      "label": "NoSQL Data Modeling",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "etl",
+      "label": "ETL & Data Pipelines",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "olap",
+      "label": "OLAP & Data Warehousing",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "stream-processing",
+      "label": "Stream Processing Concepts",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-governance",
+      "label": "Data Governance",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-quality",
+      "label": "Data Quality & Validation",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "feature-store",
+      "label": "Feature Store",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-wrangling",
+      "label": "Data Wrangling & Cleaning",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-visualization",
+      "label": "Data Visualization",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-pipeline-orchestration",
+      "label": "Pipeline Orchestration",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-lake",
+      "label": "Data Lake",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-warehouse",
+      "label": "Data Warehouse",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "data-integration",
+      "label": "Data Integration",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "applied-ml",
+      "label": "Applied Machine Learning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "feature-engineering",
+      "label": "Feature Engineering",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "neural-nets",
+      "label": "Neural Networks",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "computer-vision",
+      "label": "Computer Vision Concepts",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "llm-foundations",
+      "label": "Large Language Models (LLMs)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "prompt-engineering",
+      "label": "Prompt Engineering",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "llm-api-integration",
+      "label": "LLM API Integration",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "embeddings",
+      "label": "Embeddings & Semantic Search",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "rag",
+      "label": "Retrieval-Augmented Generation (RAG)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "mcp",
+      "label": "Model Context Protocol (MCP)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "agentic-orchestration",
+      "label": "Agentic Orchestration",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "edge-ai",
+      "label": "Edge AI & On-Device Inference",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "mlops",
+      "label": "MLOps Fundamentals",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "fine-tuning",
+      "label": "Model Fine-Tuning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "model-quantization",
+      "label": "Model Quantization",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "model-serving",
+      "label": "Model Serving & APIs",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "inference-opt",
+      "label": "Inference Optimization (vLLM/TensorRT)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "ml-observability",
+      "label": "ML Monitoring & Observability",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "eval-frameworks",
+      "label": "LLM Evaluation & Benchmarks",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "ai-safety",
+      "label": "AI Safety & Red Teaming",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "nlp",
+      "label": "Natural Language Processing",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "recommender-systems",
+      "label": "Recommender Systems",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "generative-ai",
+      "label": "Generative AI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "multimodal-ai",
+      "label": "Multimodal AI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "speech-ai",
+      "label": "Speech AI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "time-series-ai",
+      "label": "Time Series AI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "reinforcement-learning",
+      "label": "Reinforcement Learning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "model-evaluation",
+      "label": "Model Evaluation & Validation",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "knowledge-distillation",
+      "label": "Knowledge Distillation",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "supervised-learning",
+      "label": "Supervised Learning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "unsupervised-learning",
+      "label": "Unsupervised Learning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "ensemble-methods",
+      "label": "Ensemble Methods",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "transfer-learning",
+      "label": "Transfer Learning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "attention-mechanism",
+      "label": "Attention Mechanism",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "sequence-models",
+      "label": "Sequence Models",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "rlhf",
+      "label": "RLHF (Reinforcement Learning from Human Feedback)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "model-interpretability",
+      "label": "Model Interpretability",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "adversarial-robustness",
+      "label": "Adversarial Robustness",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "experiment-tracking",
+      "label": "Experiment Tracking",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "hyperparameter-tuning",
+      "label": "Hyperparameter Tuning",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "cross-validation",
+      "label": "Cross-Validation",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "auth-security",
+      "label": "Authentication & Authorization (OAuth/JWT/SAML)",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "app-security",
+      "label": "Application Security",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "pen-testing",
+      "label": "Penetration Testing",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "compliance",
+      "label": "Compliance (SOC 2/GDPR)",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "nist-iso",
+      "label": "NIST / ISO 27001",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "tcp-ip",
+      "label": "TCP/IP Fundamentals",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "dns-http",
+      "label": "DNS & HTTP",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "vpns",
+      "label": "VPNs",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "siem",
+      "label": "SIEM (Splunk/Sentinel)",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "ids-ips",
+      "label": "IDS/IPS",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "firewalls",
+      "label": "Firewalls & Network Security",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "zero-trust",
+      "label": "Zero Trust Architecture",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "threat-modeling",
+      "label": "Threat Modeling",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "api-security",
+      "label": "API Security",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "secure-sdlc",
+      "label": "Secure SDLC",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "identity-access",
+      "label": "Identity & Access Management",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "cryptography",
+      "label": "Cryptography",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "key-management",
+      "label": "Key Management",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "certificate-management",
+      "label": "Certificate Management",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "secure-coding",
+      "label": "Secure Coding Practices",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "security-testing",
+      "label": "Security Testing",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "digital-forensics",
+      "label": "Digital Forensics",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "social-engineering",
+      "label": "Social Engineering",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "red-teaming",
+      "label": "Red Teaming",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "blue-teaming",
+      "label": "Blue Teaming",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "automated-testing",
+      "label": "Automated Testing",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "tdd",
+      "label": "Test-Driven Development",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "test-automation",
+      "label": "Test Automation Frameworks",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "load-testing",
+      "label": "Load & Performance Testing",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "bdd",
+      "label": "Behavior-Driven Development",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "test-pyramid",
+      "label": "Testing Pyramid & Strategy",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "accessibility-testing",
+      "label": "Accessibility Testing",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "mobile-fundamentals",
+      "label": "Mobile App Fundamentals",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "mobile-app-architecture",
+      "label": "Mobile App Architecture",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "react",
+      "label": "React",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "vuejs",
+      "label": "Vue.js",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "svelte",
+      "label": "Svelte",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "angular",
+      "label": "Angular",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "nextjs",
+      "label": "Next.js",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "tailwind-css",
+      "label": "Tailwind CSS",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "sass-less",
+      "label": "Sass / Less",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "state-management",
+      "label": "State Management",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "redux-zustand",
+      "label": "Redux / Zustand",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "build-tools",
+      "label": "Build Tools (Webpack/Vite)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "d3js",
+      "label": "D3.js",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "chartjs",
+      "label": "Chart.js",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "alpinejs",
+      "label": "Alpine.js",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "lighthouse",
+      "label": "Google Lighthouse",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "module-federation",
+      "label": "Module Federation / single-spa",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "nodejs",
+      "label": "Node.js",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "express",
+      "label": "Express.js",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "nestjs",
+      "label": "NestJS",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "django",
+      "label": "Django",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "flask",
+      "label": "Flask",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "fastapi",
+      "label": "FastAPI",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "rails",
+      "label": "Ruby on Rails",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "spring-boot",
+      "label": "Spring Boot",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "laravel",
+      "label": "Laravel",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "dotnet-core",
+      "label": ".NET Core",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "asp-net-core",
+      "label": "ASP.NET Core",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "blazor",
+      "label": "Blazor",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "ef-core",
+      "label": "Entity Framework Core",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "mongoose",
+      "label": "Mongoose",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "jwt",
+      "label": "JWT Library",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "graphql",
+      "label": "GraphQL (Apollo/Relay)",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "hasura",
+      "label": "Hasura GraphQL Engine",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "grpc-tool",
+      "label": "gRPC Tooling",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "opencv",
+      "label": "OpenCV",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "openapi",
+      "label": "OpenAPI / Swagger",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "aws-api-gateway",
+      "label": "AWS API Gateway / Kong",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "figma",
+      "label": "Figma",
+      "category": "Backend and APIs"
+    },
+    {
+      "skill_key": "flutter",
+      "label": "Flutter",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "react-native",
+      "label": "React Native",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "ios-swift",
+      "label": "iOS Development (Swift)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "swiftui",
+      "label": "SwiftUI",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "android-kotlin",
+      "label": "Android Development (Kotlin)",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "jetpack-compose",
+      "label": "Jetpack Compose",
+      "category": "Frontend, mobile and user experience"
+    },
+    {
+      "skill_key": "postgres",
+      "label": "PostgreSQL",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "mysql",
+      "label": "MySQL",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "sql-server",
+      "label": "Microsoft SQL Server",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "mongodb",
+      "label": "MongoDB",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "dynamodb",
+      "label": "DynamoDB",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "cosmos-db",
+      "label": "Azure Cosmos DB",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "elasticsearch",
+      "label": "Elasticsearch",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "redis",
+      "label": "Caching (Redis)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "caching-strategies",
+      "label": "Advanced Caching Strategies",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "snowflake",
+      "label": "Snowflake",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "redshift",
+      "label": "Amazon Redshift",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "bigquery",
+      "label": "BigQuery",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "microsoft-fabric",
+      "label": "Microsoft Fabric",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "dbt",
+      "label": "dbt (Data Build Tool)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "airflow",
+      "label": "Apache Airflow",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "kafka",
+      "label": "Apache Kafka",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "message-queues",
+      "label": "Message Queues (RabbitMQ/SQS)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "spark",
+      "label": "Apache Spark",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "databricks",
+      "label": "Databricks",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "azure-data-factory",
+      "label": "Azure Data Factory",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "vector-db",
+      "label": "Vector Databases (pgvector/Pinecone)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "hadoop",
+      "label": "Hadoop",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "tableau",
+      "label": "Tableau",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "power-bi",
+      "label": "Power BI",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "ssis",
+      "label": "SQL Server Integration Services (SSIS)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "ssrs",
+      "label": "SQL Server Reporting Services (SSRS)",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "erwin",
+      "label": "Erwin",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "er-studio",
+      "label": "ER Studio",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "great-expectations",
+      "label": "Great Expectations",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "feast",
+      "label": "Feast / Tecton",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "purview",
+      "label": "Microsoft Purview / Collibra",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "pandas-numpy",
+      "label": "Pandas & NumPy",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "tensorflow-pytorch",
+      "label": "TensorFlow / PyTorch",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "jax",
+      "label": "JAX & Functional DL",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "transformers",
+      "label": "Transformer Architectures",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "vision-transformers",
+      "label": "Vision Transformers (ViT)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "diffusion-models",
+      "label": "Diffusion & Multimodal AI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "langchain",
+      "label": "LangChain",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "llamaindex",
+      "label": "LlamaIndex",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "autogen",
+      "label": "Autogen Framework",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "crewai",
+      "label": "CrewAI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "semantic-kernel",
+      "label": "Semantic Kernel",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "mcp-tool",
+      "label": "MCP Tooling",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "ai-agent-service",
+      "label": "Azure AI Agent Service",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "mlflow",
+      "label": "MLflow",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "kubeflow",
+      "label": "Kubeflow",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "peft-lora",
+      "label": "PEFT / LoRA Libraries",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "inference-opt-tool",
+      "label": "Applied Inference Optimization (vLLM + TensorRT Lab)",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "vertex-ai",
+      "label": "Vertex AI",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "sagemaker",
+      "label": "AWS SageMaker",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "azure-ai-foundry",
+      "label": "Azure AI Foundry",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "spacy",
+      "label": "spaCy",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "nltk",
+      "label": "NLTK",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "librosa",
+      "label": "Librosa",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "whisper",
+      "label": "Whisper",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "onnx",
+      "label": "ONNX",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "ollama",
+      "label": "Ollama",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "vllm",
+      "label": "vLLM",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "tensorrt",
+      "label": "TensorRT",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "guardrails",
+      "label": "NeMo Guardrails / Llama Guard",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "arize",
+      "label": "Arize / Evidently",
+      "category": "AI and machine learning"
+    },
+    {
+      "skill_key": "docker",
+      "label": "Docker",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "aws",
+      "label": "AWS",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure",
+      "label": "Microsoft Azure",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "gcp",
+      "label": "Google Cloud Platform",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "s3",
+      "label": "AWS S3",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "sqs",
+      "label": "AWS SQS",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "elb",
+      "label": "AWS ELB",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "kubernetes",
+      "label": "Kubernetes",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "terraform",
+      "label": "Terraform",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "ansible",
+      "label": "Ansible",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "github-actions",
+      "label": "GitHub Actions",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "gitlab-ci",
+      "label": "GitLab CI",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure-devops",
+      "label": "Azure DevOps",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "jenkins",
+      "label": "Jenkins",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "circleci",
+      "label": "CircleCI",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "prometheus",
+      "label": "Prometheus",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "grafana",
+      "label": "Grafana",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "datadog",
+      "label": "Datadog",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "sentry",
+      "label": "Sentry (Error Tracking)",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "newrelic",
+      "label": "New Relic",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "helm",
+      "label": "Helm",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "pulumi",
+      "label": "Pulumi",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "cloudflare",
+      "label": "Cloudflare",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "vercel",
+      "label": "Vercel",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "netlify",
+      "label": "Netlify",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "aws-lambda",
+      "label": "Serverless (AWS Lambda)",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure-functions",
+      "label": "Azure Functions",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure-data-lake",
+      "label": "Azure Data Lake",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure-cognitive-search",
+      "label": "Azure Cognitive Search",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure-storage",
+      "label": "Azure Storage",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "azure-logic-apps",
+      "label": "Azure Logic Apps",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "argocd",
+      "label": "ArgoCD / Flux",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "vault",
+      "label": "HashiCorp Vault",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "pagerduty",
+      "label": "PagerDuty / Opsgenie",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "elastic-stack",
+      "label": "Elastic Stack (ELK)",
+      "category": "Cloud and DevOps"
+    },
+    {
+      "skill_key": "jest",
+      "label": "Jest",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "cypress",
+      "label": "Cypress",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "playwright",
+      "label": "Playwright",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "selenium",
+      "label": "Selenium",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "cucumber",
+      "label": "Cucumber",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "postman",
+      "label": "Postman",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "jmeter",
+      "label": "JMeter",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "uipath",
+      "label": "UiPath (RPA)",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "power-automate",
+      "label": "Microsoft Power Automate",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "webdriverio",
+      "label": "WebDriverIO",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "testcafe",
+      "label": "TestCafe",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "pact",
+      "label": "Pact",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "axe-core",
+      "label": "axe-core Accessibility Testing",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "percy",
+      "label": "Percy / Chromatic",
+      "category": "Testing and quality"
+    },
+    {
+      "skill_key": "cms-fundamentals",
+      "label": "CMS Fundamentals",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "wordpress",
+      "label": "WordPress",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "webflow",
+      "label": "Webflow",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "shopify",
+      "label": "Shopify Development",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "liquid",
+      "label": "Shopify Liquid",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "hydrogen",
+      "label": "Shopify Hydrogen (Headless)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "shopify-pos",
+      "label": "Shopify POS",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "hubspot-cms",
+      "label": "HubSpot CMS",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "hubl",
+      "label": "HubL",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "hubdb",
+      "label": "HubDB",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "hubspot-crm",
+      "label": "HubSpot CRM",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "contentful",
+      "label": "Contentful (Headless CMS)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "sanity",
+      "label": "Sanity (Headless CMS)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "supabase",
+      "label": "Supabase",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "firebase",
+      "label": "Firebase",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "stripe",
+      "label": "Payments Integration (Stripe)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "algolia",
+      "label": "Algolia (Search)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "twilio",
+      "label": "Twilio (SMS/Voice API)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "sendgrid",
+      "label": "SendGrid (Transactional Email)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "netsuite",
+      "label": "NetSuite / SuiteScript",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "suitescript",
+      "label": "SuiteScript 1.0/2.0/2.1",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "suitetalk",
+      "label": "SuiteTalk (SOAP/REST)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "suiteflow",
+      "label": "SuiteFlow",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "ipaaS",
+      "label": "iPaaS (Celigo/Boomi/Mulesoft)",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "headless-commerce",
+      "label": "Headless Commerce",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "crm-customization",
+      "label": "CRM Customization & Automation",
+      "category": "Business platforms and integrations"
+    },
+    {
+      "skill_key": "data-mapping",
+      "label": "Data Mapping & Migration",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "csv-processing",
+      "label": "CSV/JSON Processing",
+      "category": "Databases and data engineering"
+    },
+    {
+      "skill_key": "dig-curl",
+      "label": "dig / curl",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "wireguard",
+      "label": "WireGuard / OpenVPN",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "snort",
+      "label": "Snort / Suricata",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "burp-suite",
+      "label": "Burp Suite",
+      "category": "Security and networking"
+    },
+    {
+      "skill_key": "concurrency",
+      "label": "Concurrency & Parallelism",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "profiling",
+      "label": "Profiling & Benchmarking",
+      "category": "Programming foundations and languages"
+    },
+    {
+      "skill_key": "perf-optimization",
+      "label": "Performance Optimization",
+      "category": "Programming foundations and languages"
+    }
+  ],
+  "edges": [
+    {
+      "source": "prog-fundamentals",
+      "target": "javascript",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "python",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "java",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "csharp",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "go",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "ruby",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "php",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "cpp",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "dart",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "scala",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "swift",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "kotlin",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "bash",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "powershell",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "html-css",
+      "required_level": 1
+    },
+    {
+      "source": "linux-fundamentals",
+      "target": "bash",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "functions-modularization",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "error-handling",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "oop",
+      "required_level": 1
+    },
+    {
+      "source": "functions-modularization",
+      "target": "oop",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "functional-programming",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "functional-programming",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "functional-programming",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "async-programming",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "async-programming",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "async-programming",
+      "required_level": 1
+    },
+    {
+      "source": "csharp",
+      "target": "async-programming",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "state-machines",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "dependency-management",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "code-quality",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "testing-basics",
+      "required_level": 1
+    },
+    {
+      "source": "git",
+      "target": "version-control-workflows",
+      "required_level": 2
+    },
+    {
+      "source": "version-control-workflows",
+      "target": "ci-cd",
+      "required_level": 2
+    },
+    {
+      "source": "json",
+      "target": "api-consumption",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "api-consumption",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "automated-testing",
+      "required_level": 2
+    },
+    {
+      "source": "xml-xslt",
+      "target": "data-mapping",
+      "required_level": 1
+    },
+    {
+      "source": "json",
+      "target": "csv-processing",
+      "required_level": 1
+    },
+    {
+      "source": "xml-xslt",
+      "target": "csv-processing",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "data-mapping",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "tech-writing",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "responsive-design",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "accessibility-standards",
+      "required_level": 1
+    },
+    {
+      "source": "responsive-design",
+      "target": "tailwind-css",
+      "required_level": 1
+    },
+    {
+      "source": "responsive-design",
+      "target": "sass-less",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "typescript",
+      "required_level": 3
+    },
+    {
+      "source": "javascript",
+      "target": "spa",
+      "required_level": 2
+    },
+    {
+      "source": "html-css",
+      "target": "spa",
+      "required_level": 1
+    },
+    {
+      "source": "spa",
+      "target": "react",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "react",
+      "required_level": 2
+    },
+    {
+      "source": "spa",
+      "target": "vuejs",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "vuejs",
+      "required_level": 2
+    },
+    {
+      "source": "spa",
+      "target": "svelte",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "svelte",
+      "required_level": 2
+    },
+    {
+      "source": "spa",
+      "target": "angular",
+      "required_level": 1
+    },
+    {
+      "source": "typescript",
+      "target": "angular",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "angular",
+      "required_level": 3
+    },
+    {
+      "source": "react",
+      "target": "state-management-concept",
+      "required_level": 1
+    },
+    {
+      "source": "state-management",
+      "target": "redux-zustand",
+      "required_level": 1
+    },
+    {
+      "source": "react",
+      "target": "nextjs",
+      "required_level": 2
+    },
+    {
+      "source": "ssr",
+      "target": "nextjs",
+      "required_level": 1
+    },
+    {
+      "source": "typescript",
+      "target": "nextjs",
+      "required_level": 2
+    },
+    {
+      "source": "javascript",
+      "target": "nodejs",
+      "required_level": 2
+    },
+    {
+      "source": "nodejs",
+      "target": "ssr",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "build-tools",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "d3js",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "chartjs",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "alpinejs",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "alpinejs",
+      "required_level": 1
+    },
+    {
+      "source": "web-performance",
+      "target": "lighthouse",
+      "required_level": 1
+    },
+    {
+      "source": "pwa",
+      "target": "nextjs",
+      "required_level": 2
+    },
+    {
+      "source": "spa",
+      "target": "pwa",
+      "required_level": 2
+    },
+    {
+      "source": "pwa",
+      "target": "lighthouse",
+      "required_level": 1
+    },
+    {
+      "source": "micro-frontends",
+      "target": "module-federation",
+      "required_level": 2
+    },
+    {
+      "source": "react",
+      "target": "micro-frontends",
+      "required_level": 3
+    },
+    {
+      "source": "build-tools",
+      "target": "micro-frontends",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "css-architecture",
+      "required_level": 1
+    },
+    {
+      "source": "css-architecture",
+      "target": "tailwind-css",
+      "required_level": 1
+    },
+    {
+      "source": "css-architecture",
+      "target": "sass-less",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "dom-manipulation",
+      "required_level": 1
+    },
+    {
+      "source": "dom-manipulation",
+      "target": "react",
+      "required_level": 1
+    },
+    {
+      "source": "dom-manipulation",
+      "target": "vuejs",
+      "required_level": 1
+    },
+    {
+      "source": "dom-manipulation",
+      "target": "svelte",
+      "required_level": 1
+    },
+    {
+      "source": "dom-manipulation",
+      "target": "angular",
+      "required_level": 1
+    },
+    {
+      "source": "spa",
+      "target": "client-side-routing",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "form-validation",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "form-validation",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "browser-apis",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "browser-apis",
+      "required_level": 1
+    },
+    {
+      "source": "web-security-basics",
+      "target": "app-security",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "web-security-basics",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "web-security-basics",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "mvc",
+      "required_level": 1
+    },
+    {
+      "source": "mvc",
+      "target": "laravel",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "mvvm",
+      "required_level": 1
+    },
+    {
+      "source": "mvvm",
+      "target": "vuejs",
+      "required_level": 1
+    },
+    {
+      "source": "mvvm",
+      "target": "blazor",
+      "required_level": 1
+    },
+    {
+      "source": "mvvm",
+      "target": "angular",
+      "required_level": 1
+    },
+    {
+      "source": "nodejs",
+      "target": "express",
+      "required_level": 2
+    },
+    {
+      "source": "typescript",
+      "target": "nestjs",
+      "required_level": 2
+    },
+    {
+      "source": "express",
+      "target": "nestjs",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "django",
+      "required_level": 3
+    },
+    {
+      "source": "python",
+      "target": "flask",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "fastapi",
+      "required_level": 3
+    },
+    {
+      "source": "rest",
+      "target": "fastapi",
+      "required_level": 2
+    },
+    {
+      "source": "api-design",
+      "target": "fastapi",
+      "required_level": 3
+    },
+    {
+      "source": "ruby",
+      "target": "rails",
+      "required_level": 3
+    },
+    {
+      "source": "java",
+      "target": "spring-boot",
+      "required_level": 3
+    },
+    {
+      "source": "php",
+      "target": "laravel",
+      "required_level": 3
+    },
+    {
+      "source": "csharp",
+      "target": "dotnet-core",
+      "required_level": 1
+    },
+    {
+      "source": "dotnet-core",
+      "target": "asp-net-core",
+      "required_level": 1
+    },
+    {
+      "source": "mvc",
+      "target": "asp-net-core",
+      "required_level": 2
+    },
+    {
+      "source": "api-design",
+      "target": "asp-net-core",
+      "required_level": 3
+    },
+    {
+      "source": "dotnet-core",
+      "target": "blazor",
+      "required_level": 1
+    },
+    {
+      "source": "csharp",
+      "target": "ef-core",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "ef-core",
+      "required_level": 1
+    },
+    {
+      "source": "orm",
+      "target": "ef-core",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "odm",
+      "required_level": 1
+    },
+    {
+      "source": "odm",
+      "target": "mongoose",
+      "required_level": 1
+    },
+    {
+      "source": "nodejs",
+      "target": "mongoose",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "mongoose",
+      "required_level": 1
+    },
+    {
+      "source": "oop",
+      "target": "dependency-injection",
+      "required_level": 1
+    },
+    {
+      "source": "dependency-injection",
+      "target": "nestjs",
+      "required_level": 1
+    },
+    {
+      "source": "dependency-injection",
+      "target": "asp-net-core",
+      "required_level": 1
+    },
+    {
+      "source": "nodejs",
+      "target": "middleware",
+      "required_level": 1
+    },
+    {
+      "source": "middleware",
+      "target": "express",
+      "required_level": 1
+    },
+    {
+      "source": "middleware",
+      "target": "nestjs",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "routing",
+      "required_level": 1
+    },
+    {
+      "source": "routing",
+      "target": "express",
+      "required_level": 1
+    },
+    {
+      "source": "routing",
+      "target": "flask",
+      "required_level": 1
+    },
+    {
+      "source": "routing",
+      "target": "fastapi",
+      "required_level": 1
+    },
+    {
+      "source": "auth-security",
+      "target": "authentication",
+      "required_level": 1
+    },
+    {
+      "source": "authentication",
+      "target": "jwt",
+      "required_level": 1
+    },
+    {
+      "source": "auth-security",
+      "target": "authorization",
+      "required_level": 1
+    },
+    {
+      "source": "authorization",
+      "target": "app-security",
+      "required_level": 1
+    },
+    {
+      "source": "authentication",
+      "target": "session-management",
+      "required_level": 1
+    },
+    {
+      "source": "caching",
+      "target": "caching-strategies",
+      "required_level": 2
+    },
+    {
+      "source": "redis",
+      "target": "caching-strategies",
+      "required_level": 2
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "caching",
+      "required_level": 2
+    },
+    {
+      "source": "message-queueing",
+      "target": "message-queues",
+      "required_level": 1
+    },
+    {
+      "source": "message-queueing",
+      "target": "kafka",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "message-queueing",
+      "required_level": 2
+    },
+    {
+      "source": "event-driven-arch",
+      "target": "message-queueing",
+      "required_level": 2
+    },
+    {
+      "source": "sql",
+      "target": "database-transactions",
+      "required_level": 2
+    },
+    {
+      "source": "database-transactions",
+      "target": "postgres",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "database-transactions",
+      "required_level": 2
+    },
+    {
+      "source": "logging",
+      "target": "observability-ops",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "logging",
+      "required_level": 1
+    },
+    {
+      "source": "configuration-management-app",
+      "target": "dotnet-core",
+      "required_level": 1
+    },
+    {
+      "source": "configuration-management-app",
+      "target": "spring-boot",
+      "required_level": 1
+    },
+    {
+      "source": "containerization",
+      "target": "configuration-management-app",
+      "required_level": 2
+    },
+    {
+      "source": "background-jobs",
+      "target": "message-queues",
+      "required_level": 1
+    },
+    {
+      "source": "background-jobs",
+      "target": "redis",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "background-jobs",
+      "required_level": 2
+    },
+    {
+      "source": "rate-limiting",
+      "target": "api-gateway",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "rate-limiting",
+      "required_level": 2
+    },
+    {
+      "source": "networking",
+      "target": "rate-limiting",
+      "required_level": 2
+    },
+    {
+      "source": "idempotency",
+      "target": "api-design",
+      "required_level": 1
+    },
+    {
+      "source": "distributed-sys",
+      "target": "idempotency",
+      "required_level": 2
+    },
+    {
+      "source": "rest",
+      "target": "api-design",
+      "required_level": 2
+    },
+    {
+      "source": "networking",
+      "target": "rest",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "graphql-arch",
+      "required_level": 2
+    },
+    {
+      "source": "graphql-arch",
+      "target": "graphql",
+      "required_level": 1
+    },
+    {
+      "source": "graphql-arch",
+      "target": "hasura",
+      "required_level": 1
+    },
+    {
+      "source": "postgres",
+      "target": "hasura",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "grpc",
+      "required_level": 1
+    },
+    {
+      "source": "grpc",
+      "target": "grpc-tool",
+      "required_level": 1
+    },
+    {
+      "source": "go",
+      "target": "grpc",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "microservices",
+      "required_level": 3
+    },
+    {
+      "source": "microservices",
+      "target": "event-driven-arch",
+      "required_level": 1
+    },
+    {
+      "source": "event-driven-arch",
+      "target": "kafka",
+      "required_level": 1
+    },
+    {
+      "source": "event-driven-arch",
+      "target": "message-queues",
+      "required_level": 1
+    },
+    {
+      "source": "microservices",
+      "target": "systems-design",
+      "required_level": 3
+    },
+    {
+      "source": "distributed-sys",
+      "target": "systems-design",
+      "required_level": 3
+    },
+    {
+      "source": "api-design",
+      "target": "serverless-arch",
+      "required_level": 2
+    },
+    {
+      "source": "serverless-arch",
+      "target": "aws-lambda",
+      "required_level": 1
+    },
+    {
+      "source": "serverless-arch",
+      "target": "azure-functions",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "api-testing",
+      "required_level": 2
+    },
+    {
+      "source": "automated-testing",
+      "target": "api-testing",
+      "required_level": 2
+    },
+    {
+      "source": "api-testing",
+      "target": "postman",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "api-gateway",
+      "required_level": 2
+    },
+    {
+      "source": "microservices",
+      "target": "api-gateway",
+      "required_level": 3
+    },
+    {
+      "source": "api-gateway",
+      "target": "aws-api-gateway",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "contract-testing",
+      "required_level": 2
+    },
+    {
+      "source": "automated-testing",
+      "target": "contract-testing",
+      "required_level": 2
+    },
+    {
+      "source": "contract-testing",
+      "target": "pact",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "webhooks",
+      "required_level": 1
+    },
+    {
+      "source": "webhooks",
+      "target": "stripe",
+      "required_level": 2
+    },
+    {
+      "source": "webhooks",
+      "target": "twilio",
+      "required_level": 2
+    },
+    {
+      "source": "webhooks",
+      "target": "github-actions",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "api-documentation",
+      "required_level": 2
+    },
+    {
+      "source": "tech-writing",
+      "target": "api-documentation",
+      "required_level": 1
+    },
+    {
+      "source": "api-documentation",
+      "target": "openapi",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "data-modeling",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "postgres",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "mysql",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "sql-server",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "orm",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "nosql-db",
+      "required_level": 2
+    },
+    {
+      "source": "nosql-db",
+      "target": "mongodb",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "dynamodb",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "cosmos-db",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "elasticsearch",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "redis",
+      "required_level": 1
+    },
+    {
+      "source": "postgres",
+      "target": "supabase",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "supabase",
+      "required_level": 1
+    },
+    {
+      "source": "nosql-db",
+      "target": "firebase",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "firebase",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "etl",
+      "required_level": 1
+    },
+    {
+      "source": "etl",
+      "target": "airflow",
+      "required_level": 2
+    },
+    {
+      "source": "etl",
+      "target": "azure-data-factory",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-data-factory",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "airflow",
+      "required_level": 2
+    },
+    {
+      "source": "etl",
+      "target": "spark",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "spark",
+      "required_level": 2
+    },
+    {
+      "source": "scala",
+      "target": "spark",
+      "required_level": 1
+    },
+    {
+      "source": "spark",
+      "target": "databricks",
+      "required_level": 1
+    },
+    {
+      "source": "etl",
+      "target": "stream-processing",
+      "required_level": 1
+    },
+    {
+      "source": "stream-processing",
+      "target": "kafka",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "olap",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "snowflake",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "redshift",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "bigquery",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "microsoft-fabric",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "tableau",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "power-bi",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "dbt",
+      "required_level": 1
+    },
+    {
+      "source": "etl",
+      "target": "hadoop",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "hadoop",
+      "required_level": 1
+    },
+    {
+      "source": "sql-server",
+      "target": "ssis",
+      "required_level": 1
+    },
+    {
+      "source": "etl",
+      "target": "ssis",
+      "required_level": 1
+    },
+    {
+      "source": "sql-server",
+      "target": "ssrs",
+      "required_level": 1
+    },
+    {
+      "source": "olap",
+      "target": "ssrs",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "erwin",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "er-studio",
+      "required_level": 1
+    },
+    {
+      "source": "data-mapping",
+      "target": "etl",
+      "required_level": 1
+    },
+    {
+      "source": "data-mapping",
+      "target": "ipaaS",
+      "required_level": 1
+    },
+    {
+      "source": "csv-processing",
+      "target": "data-mapping",
+      "required_level": 1
+    },
+    {
+      "source": "csv-processing",
+      "target": "pandas-numpy",
+      "required_level": 1
+    },
+    {
+      "source": "csv-processing",
+      "target": "ssis",
+      "required_level": 1
+    },
+    {
+      "source": "data-governance",
+      "target": "purview",
+      "required_level": 3
+    },
+    {
+      "source": "compliance",
+      "target": "data-governance",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "data-governance",
+      "required_level": 1
+    },
+    {
+      "source": "data-quality",
+      "target": "great-expectations",
+      "required_level": 2
+    },
+    {
+      "source": "etl",
+      "target": "data-quality",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "data-quality",
+      "required_level": 1
+    },
+    {
+      "source": "feature-store",
+      "target": "feast",
+      "required_level": 3
+    },
+    {
+      "source": "applied-ml",
+      "target": "feature-store",
+      "required_level": 1
+    },
+    {
+      "source": "mlops",
+      "target": "feature-store",
+      "required_level": 1
+    },
+    {
+      "source": "data-wrangling",
+      "target": "pandas-numpy",
+      "required_level": 1
+    },
+    {
+      "source": "etl",
+      "target": "data-wrangling",
+      "required_level": 1
+    },
+    {
+      "source": "data-wrangling",
+      "target": "data-quality",
+      "required_level": 1
+    },
+    {
+      "source": "data-visualization",
+      "target": "d3js",
+      "required_level": 1
+    },
+    {
+      "source": "data-visualization",
+      "target": "chartjs",
+      "required_level": 1
+    },
+    {
+      "source": "data-visualization",
+      "target": "tableau",
+      "required_level": 1
+    },
+    {
+      "source": "data-visualization",
+      "target": "power-bi",
+      "required_level": 1
+    },
+    {
+      "source": "sql",
+      "target": "data-visualization",
+      "required_level": 2
+    },
+    {
+      "source": "data-modeling",
+      "target": "data-visualization",
+      "required_level": 2
+    },
+    {
+      "source": "etl",
+      "target": "data-pipeline-orchestration",
+      "required_level": 1
+    },
+    {
+      "source": "data-pipeline-orchestration",
+      "target": "airflow",
+      "required_level": 1
+    },
+    {
+      "source": "data-lake",
+      "target": "azure-data-lake",
+      "required_level": 1
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "data-lake",
+      "required_level": 2
+    },
+    {
+      "source": "data-warehouse",
+      "target": "snowflake",
+      "required_level": 1
+    },
+    {
+      "source": "data-warehouse",
+      "target": "redshift",
+      "required_level": 1
+    },
+    {
+      "source": "data-warehouse",
+      "target": "bigquery",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "data-warehouse",
+      "required_level": 2
+    },
+    {
+      "source": "data-integration",
+      "target": "etl",
+      "required_level": 1
+    },
+    {
+      "source": "data-integration",
+      "target": "ipaaS",
+      "required_level": 1
+    },
+    {
+      "source": "data-mapping",
+      "target": "data-integration",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "pandas-numpy",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "applied-ml",
+      "required_level": 2
+    },
+    {
+      "source": "pandas-numpy",
+      "target": "applied-ml",
+      "required_level": 1
+    },
+    {
+      "source": "applied-ml",
+      "target": "feature-engineering",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "neural-nets",
+      "required_level": 2
+    },
+    {
+      "source": "neural-nets",
+      "target": "tensorflow-pytorch",
+      "required_level": 1
+    },
+    {
+      "source": "neural-nets",
+      "target": "jax",
+      "required_level": 1
+    },
+    {
+      "source": "computer-vision",
+      "target": "opencv",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "opencv",
+      "required_level": 2
+    },
+    {
+      "source": "cpp",
+      "target": "opencv",
+      "required_level": 2
+    },
+    {
+      "source": "neural-nets",
+      "target": "transformers",
+      "required_level": 1
+    },
+    {
+      "source": "transformers",
+      "target": "vision-transformers",
+      "required_level": 1
+    },
+    {
+      "source": "transformers",
+      "target": "diffusion-models",
+      "required_level": 1
+    },
+    {
+      "source": "neural-nets",
+      "target": "llm-foundations",
+      "required_level": 1
+    },
+    {
+      "source": "llm-foundations",
+      "target": "prompt-engineering",
+      "required_level": 2
+    },
+    {
+      "source": "llm-foundations",
+      "target": "embeddings",
+      "required_level": 1
+    },
+    {
+      "source": "embeddings",
+      "target": "vector-db",
+      "required_level": 2
+    },
+    {
+      "source": "llm-foundations",
+      "target": "llm-api-integration",
+      "required_level": 2
+    },
+    {
+      "source": "api-consumption",
+      "target": "llm-api-integration",
+      "required_level": 1
+    },
+    {
+      "source": "prompt-engineering",
+      "target": "llm-api-integration",
+      "required_level": 1
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "langchain",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "langchain",
+      "required_level": 2
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "llamaindex",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "llamaindex",
+      "required_level": 2
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "autogen",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "autogen",
+      "required_level": 2
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "crewai",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "crewai",
+      "required_level": 2
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "semantic-kernel",
+      "required_level": 1
+    },
+    {
+      "source": "csharp",
+      "target": "semantic-kernel",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "semantic-kernel",
+      "required_level": 2
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "mcp",
+      "required_level": 2
+    },
+    {
+      "source": "mcp",
+      "target": "mcp-tool",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "mcp-tool",
+      "required_level": 2
+    },
+    {
+      "source": "typescript",
+      "target": "mcp-tool",
+      "required_level": 2
+    },
+    {
+      "source": "mcp",
+      "target": "agentic-orchestration",
+      "required_level": 2
+    },
+    {
+      "source": "rag",
+      "target": "agentic-orchestration",
+      "required_level": 2
+    },
+    {
+      "source": "agentic-orchestration",
+      "target": "autogen",
+      "required_level": 1
+    },
+    {
+      "source": "agentic-orchestration",
+      "target": "crewai",
+      "required_level": 1
+    },
+    {
+      "source": "agentic-orchestration",
+      "target": "ai-agent-service",
+      "required_level": 1
+    },
+    {
+      "source": "tensorflow-pytorch",
+      "target": "edge-ai",
+      "required_level": 3
+    },
+    {
+      "source": "model-quantization",
+      "target": "edge-ai",
+      "required_level": 3
+    },
+    {
+      "source": "edge-ai",
+      "target": "inference-opt",
+      "required_level": 1
+    },
+    {
+      "source": "transformers",
+      "target": "inference-opt",
+      "required_level": 1
+    },
+    {
+      "source": "inference-opt",
+      "target": "inference-opt-tool",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "inference-opt-tool",
+      "required_level": 3
+    },
+    {
+      "source": "llm-foundations",
+      "target": "model-quantization",
+      "required_level": 1
+    },
+    {
+      "source": "llm-foundations",
+      "target": "fine-tuning",
+      "required_level": 3
+    },
+    {
+      "source": "tensorflow-pytorch",
+      "target": "fine-tuning",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "fine-tuning",
+      "required_level": 1
+    },
+    {
+      "source": "fine-tuning",
+      "target": "peft-lora",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "peft-lora",
+      "required_level": 3
+    },
+    {
+      "source": "tensorflow-pytorch",
+      "target": "peft-lora",
+      "required_level": 1
+    },
+    {
+      "source": "peft-lora",
+      "target": "inference-opt",
+      "required_level": 1
+    },
+    {
+      "source": "docker",
+      "target": "model-serving",
+      "required_level": 1
+    },
+    {
+      "source": "distributed-sys",
+      "target": "model-serving",
+      "required_level": 1
+    },
+    {
+      "source": "mlops",
+      "target": "model-serving",
+      "required_level": 3
+    },
+    {
+      "source": "model-serving",
+      "target": "ml-observability",
+      "required_level": 1
+    },
+    {
+      "source": "llm-foundations",
+      "target": "eval-frameworks",
+      "required_level": 1
+    },
+    {
+      "source": "eval-frameworks",
+      "target": "ai-safety",
+      "required_level": 1
+    },
+    {
+      "source": "gcp",
+      "target": "vertex-ai",
+      "required_level": 1
+    },
+    {
+      "source": "mlops",
+      "target": "vertex-ai",
+      "required_level": 1
+    },
+    {
+      "source": "aws",
+      "target": "sagemaker",
+      "required_level": 1
+    },
+    {
+      "source": "mlops",
+      "target": "sagemaker",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-ai-foundry",
+      "required_level": 1
+    },
+    {
+      "source": "llm-api-integration",
+      "target": "azure-ai-foundry",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "spacy",
+      "required_level": 2
+    },
+    {
+      "source": "nlp",
+      "target": "spacy",
+      "required_level": 1
+    },
+    {
+      "source": "pandas-numpy",
+      "target": "nltk",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "nltk",
+      "required_level": 2
+    },
+    {
+      "source": "nlp",
+      "target": "nltk",
+      "required_level": 1
+    },
+    {
+      "source": "speech-ai",
+      "target": "librosa",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "librosa",
+      "required_level": 2
+    },
+    {
+      "source": "speech-ai",
+      "target": "whisper",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "whisper",
+      "required_level": 2
+    },
+    {
+      "source": "tensorflow-pytorch",
+      "target": "onnx",
+      "required_level": 1
+    },
+    {
+      "source": "inference-opt",
+      "target": "onnx",
+      "required_level": 1
+    },
+    {
+      "source": "edge-ai",
+      "target": "onnx",
+      "required_level": 1
+    },
+    {
+      "source": "llm-foundations",
+      "target": "ollama",
+      "required_level": 1
+    },
+    {
+      "source": "model-quantization",
+      "target": "ollama",
+      "required_level": 1
+    },
+    {
+      "source": "ollama",
+      "target": "llamaindex",
+      "required_level": 1
+    },
+    {
+      "source": "inference-opt",
+      "target": "vllm",
+      "required_level": 1
+    },
+    {
+      "source": "vllm",
+      "target": "inference-opt-tool",
+      "required_level": 1
+    },
+    {
+      "source": "inference-opt",
+      "target": "tensorrt",
+      "required_level": 1
+    },
+    {
+      "source": "tensorrt",
+      "target": "inference-opt-tool",
+      "required_level": 1
+    },
+    {
+      "source": "ai-safety",
+      "target": "guardrails",
+      "required_level": 2
+    },
+    {
+      "source": "ml-observability",
+      "target": "arize",
+      "required_level": 2
+    },
+    {
+      "source": "mlops",
+      "target": "arize",
+      "required_level": 2
+    },
+    {
+      "source": "model-evaluation",
+      "target": "tensorflow-pytorch",
+      "required_level": 1
+    },
+    {
+      "source": "applied-ml",
+      "target": "model-evaluation",
+      "required_level": 2
+    },
+    {
+      "source": "model-evaluation",
+      "target": "eval-frameworks",
+      "required_level": 1
+    },
+    {
+      "source": "knowledge-distillation",
+      "target": "model-quantization",
+      "required_level": 3
+    },
+    {
+      "source": "fine-tuning",
+      "target": "knowledge-distillation",
+      "required_level": 3
+    },
+    {
+      "source": "llm-foundations",
+      "target": "knowledge-distillation",
+      "required_level": 1
+    },
+    {
+      "source": "tensorflow-pytorch",
+      "target": "knowledge-distillation",
+      "required_level": 1
+    },
+    {
+      "source": "applied-ml",
+      "target": "supervised-learning",
+      "required_level": 1
+    },
+    {
+      "source": "applied-ml",
+      "target": "unsupervised-learning",
+      "required_level": 1
+    },
+    {
+      "source": "applied-ml",
+      "target": "ensemble-methods",
+      "required_level": 1
+    },
+    {
+      "source": "neural-nets",
+      "target": "transfer-learning",
+      "required_level": 2
+    },
+    {
+      "source": "transfer-learning",
+      "target": "fine-tuning",
+      "required_level": 2
+    },
+    {
+      "source": "tensorflow-pytorch",
+      "target": "transfer-learning",
+      "required_level": 1
+    },
+    {
+      "source": "transformers",
+      "target": "attention-mechanism",
+      "required_level": 2
+    },
+    {
+      "source": "sequence-models",
+      "target": "transformers",
+      "required_level": 2
+    },
+    {
+      "source": "reinforcement-learning",
+      "target": "rlhf",
+      "required_level": 3
+    },
+    {
+      "source": "rlhf",
+      "target": "fine-tuning",
+      "required_level": 3
+    },
+    {
+      "source": "llm-foundations",
+      "target": "rlhf",
+      "required_level": 1
+    },
+    {
+      "source": "adversarial-robustness",
+      "target": "ai-safety",
+      "required_level": 2
+    },
+    {
+      "source": "experiment-tracking",
+      "target": "mlflow",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "hyperparameter-tuning",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "cross-validation",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "model-interpretability",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "adversarial-robustness",
+      "required_level": 3
+    },
+    {
+      "source": "applied-ml",
+      "target": "experiment-tracking",
+      "required_level": 2
+    },
+    {
+      "source": "mlops",
+      "target": "experiment-tracking",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "nlp",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "nlp",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "recommender-systems",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "recommender-systems",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "generative-ai",
+      "required_level": 2
+    },
+    {
+      "source": "neural-nets",
+      "target": "generative-ai",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "multimodal-ai",
+      "required_level": 3
+    },
+    {
+      "source": "neural-nets",
+      "target": "multimodal-ai",
+      "required_level": 3
+    },
+    {
+      "source": "python",
+      "target": "speech-ai",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "speech-ai",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "time-series-ai",
+      "required_level": 2
+    },
+    {
+      "source": "applied-ml",
+      "target": "time-series-ai",
+      "required_level": 2
+    },
+    {
+      "source": "python",
+      "target": "reinforcement-learning",
+      "required_level": 3
+    },
+    {
+      "source": "applied-ml",
+      "target": "reinforcement-learning",
+      "required_level": 3
+    },
+    {
+      "source": "systems-design",
+      "target": "mlops",
+      "required_level": 1
+    },
+    {
+      "source": "docker",
+      "target": "mlops",
+      "required_level": 2
+    },
+    {
+      "source": "ci-cd",
+      "target": "mlops",
+      "required_level": 2
+    },
+    {
+      "source": "mlops",
+      "target": "mlflow",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "mlflow",
+      "required_level": 2
+    },
+    {
+      "source": "mlops",
+      "target": "kubeflow",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "kubeflow",
+      "required_level": 3
+    },
+    {
+      "source": "networking",
+      "target": "cloud-fundamentals",
+      "required_level": 1
+    },
+    {
+      "source": "linux-fundamentals",
+      "target": "containerization",
+      "required_level": 1
+    },
+    {
+      "source": "containerization",
+      "target": "docker",
+      "required_level": 2
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "aws",
+      "required_level": 2
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "azure",
+      "required_level": 2
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "gcp",
+      "required_level": 2
+    },
+    {
+      "source": "aws",
+      "target": "s3",
+      "required_level": 1
+    },
+    {
+      "source": "aws",
+      "target": "sqs",
+      "required_level": 1
+    },
+    {
+      "source": "event-driven-arch",
+      "target": "sqs",
+      "required_level": 1
+    },
+    {
+      "source": "aws",
+      "target": "elb",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "elb",
+      "required_level": 1
+    },
+    {
+      "source": "containerization",
+      "target": "orchestration",
+      "required_level": 1
+    },
+    {
+      "source": "orchestration",
+      "target": "kubernetes",
+      "required_level": 2
+    },
+    {
+      "source": "kubernetes",
+      "target": "helm",
+      "required_level": 1
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "iac",
+      "required_level": 2
+    },
+    {
+      "source": "iac",
+      "target": "terraform",
+      "required_level": 1
+    },
+    {
+      "source": "iac",
+      "target": "pulumi",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "cloudflare",
+      "required_level": 1
+    },
+    {
+      "source": "aws",
+      "target": "aws-lambda",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-functions",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-data-lake",
+      "required_level": 1
+    },
+    {
+      "source": "data-modeling",
+      "target": "azure-data-lake",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-cognitive-search",
+      "required_level": 1
+    },
+    {
+      "source": "elasticsearch",
+      "target": "azure-cognitive-search",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-storage",
+      "required_level": 1
+    },
+    {
+      "source": "azure",
+      "target": "azure-logic-apps",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "azure-logic-apps",
+      "required_level": 1
+    },
+    {
+      "source": "powershell",
+      "target": "azure",
+      "required_level": 1
+    },
+    {
+      "source": "powershell",
+      "target": "power-automate",
+      "required_level": 1
+    },
+    {
+      "source": "bash",
+      "target": "github-actions",
+      "required_level": 1
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "observability-ops",
+      "required_level": 1
+    },
+    {
+      "source": "observability-ops",
+      "target": "prometheus",
+      "required_level": 1
+    },
+    {
+      "source": "observability-ops",
+      "target": "grafana",
+      "required_level": 1
+    },
+    {
+      "source": "observability-ops",
+      "target": "datadog",
+      "required_level": 1
+    },
+    {
+      "source": "observability-ops",
+      "target": "sentry",
+      "required_level": 1
+    },
+    {
+      "source": "observability-ops",
+      "target": "newrelic",
+      "required_level": 1
+    },
+    {
+      "source": "observability-ops",
+      "target": "incident-response",
+      "required_level": 1
+    },
+    {
+      "source": "incident-response",
+      "target": "pagerduty",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "github-actions",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "gitlab-ci",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "azure-devops",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "jenkins",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "circleci",
+      "required_level": 1
+    },
+    {
+      "source": "gitops",
+      "target": "argocd",
+      "required_level": 2
+    },
+    {
+      "source": "kubernetes",
+      "target": "gitops",
+      "required_level": 2
+    },
+    {
+      "source": "git",
+      "target": "gitops",
+      "required_level": 2
+    },
+    {
+      "source": "ci-cd",
+      "target": "gitops",
+      "required_level": 2
+    },
+    {
+      "source": "config-management",
+      "target": "ansible",
+      "required_level": 2
+    },
+    {
+      "source": "iac",
+      "target": "config-management",
+      "required_level": 1
+    },
+    {
+      "source": "finops",
+      "target": "aws",
+      "required_level": 2
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "finops",
+      "required_level": 1
+    },
+    {
+      "source": "finops",
+      "target": "azure",
+      "required_level": 2
+    },
+    {
+      "source": "finops",
+      "target": "gcp",
+      "required_level": 2
+    },
+    {
+      "source": "secret-management",
+      "target": "vault",
+      "required_level": 2
+    },
+    {
+      "source": "ci-cd",
+      "target": "secret-management",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "secret-management",
+      "required_level": 1
+    },
+    {
+      "source": "service-mesh",
+      "target": "kubernetes",
+      "required_level": 3
+    },
+    {
+      "source": "microservices",
+      "target": "service-mesh",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "blue-green-deployment",
+      "required_level": 3
+    },
+    {
+      "source": "kubernetes",
+      "target": "blue-green-deployment",
+      "required_level": 3
+    },
+    {
+      "source": "load-balancing",
+      "target": "elb",
+      "required_level": 2
+    },
+    {
+      "source": "load-balancing",
+      "target": "cloudflare",
+      "required_level": 1
+    },
+    {
+      "source": "log-aggregation",
+      "target": "elastic-stack",
+      "required_level": 2
+    },
+    {
+      "source": "observability-ops",
+      "target": "log-aggregation",
+      "required_level": 1
+    },
+    {
+      "source": "distributed-tracing",
+      "target": "datadog",
+      "required_level": 3
+    },
+    {
+      "source": "distributed-tracing",
+      "target": "newrelic",
+      "required_level": 1
+    },
+    {
+      "source": "container-registry",
+      "target": "docker",
+      "required_level": 2
+    },
+    {
+      "source": "container-registry",
+      "target": "kubernetes",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "tcp-ip",
+      "required_level": 1
+    },
+    {
+      "source": "tcp-ip",
+      "target": "dns-http",
+      "required_level": 1
+    },
+    {
+      "source": "tcp-ip",
+      "target": "firewalls",
+      "required_level": 1
+    },
+    {
+      "source": "tcp-ip",
+      "target": "vpns",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "auth-security",
+      "required_level": 1
+    },
+    {
+      "source": "auth-security",
+      "target": "jwt",
+      "required_level": 1
+    },
+    {
+      "source": "auth-security",
+      "target": "app-security",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "pen-testing",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "siem",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "siem",
+      "required_level": 1
+    },
+    {
+      "source": "siem",
+      "target": "ids-ips",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "compliance",
+      "required_level": 1
+    },
+    {
+      "source": "compliance",
+      "target": "nist-iso",
+      "required_level": 1
+    },
+    {
+      "source": "dns-http",
+      "target": "dig-curl",
+      "required_level": 1
+    },
+    {
+      "source": "vpns",
+      "target": "wireguard",
+      "required_level": 1
+    },
+    {
+      "source": "ids-ips",
+      "target": "snort",
+      "required_level": 1
+    },
+    {
+      "source": "pen-testing",
+      "target": "burp-suite",
+      "required_level": 1
+    },
+    {
+      "source": "zero-trust",
+      "target": "cloudflare",
+      "required_level": 2
+    },
+    {
+      "source": "auth-security",
+      "target": "zero-trust",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "zero-trust",
+      "required_level": 1
+    },
+    {
+      "source": "threat-modeling",
+      "target": "pen-testing",
+      "required_level": 2
+    },
+    {
+      "source": "app-security",
+      "target": "threat-modeling",
+      "required_level": 1
+    },
+    {
+      "source": "api-design",
+      "target": "api-security",
+      "required_level": 1
+    },
+    {
+      "source": "auth-security",
+      "target": "api-security",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "secure-sdlc",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "secure-sdlc",
+      "required_level": 1
+    },
+    {
+      "source": "identity-access",
+      "target": "aws",
+      "required_level": 2
+    },
+    {
+      "source": "identity-access",
+      "target": "azure",
+      "required_level": 2
+    },
+    {
+      "source": "auth-security",
+      "target": "identity-access",
+      "required_level": 1
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "identity-access",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "cryptography",
+      "required_level": 2
+    },
+    {
+      "source": "cryptography",
+      "target": "key-management",
+      "required_level": 2
+    },
+    {
+      "source": "key-management",
+      "target": "vault",
+      "required_level": 2
+    },
+    {
+      "source": "cryptography",
+      "target": "certificate-management",
+      "required_level": 2
+    },
+    {
+      "source": "app-security",
+      "target": "secure-coding",
+      "required_level": 2
+    },
+    {
+      "source": "security-testing",
+      "target": "pen-testing",
+      "required_level": 2
+    },
+    {
+      "source": "digital-forensics",
+      "target": "incident-response",
+      "required_level": 3
+    },
+    {
+      "source": "social-engineering",
+      "target": "pen-testing",
+      "required_level": 2
+    },
+    {
+      "source": "red-teaming",
+      "target": "pen-testing",
+      "required_level": 3
+    },
+    {
+      "source": "blue-teaming",
+      "target": "siem",
+      "required_level": 3
+    },
+    {
+      "source": "automated-testing",
+      "target": "tdd",
+      "required_level": 1
+    },
+    {
+      "source": "tdd",
+      "target": "jest",
+      "required_level": 1
+    },
+    {
+      "source": "tdd",
+      "target": "cucumber",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "jest",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "cypress",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "cypress",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "playwright",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "playwright",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "selenium",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "test-automation",
+      "required_level": 1
+    },
+    {
+      "source": "test-automation",
+      "target": "uipath",
+      "required_level": 1
+    },
+    {
+      "source": "test-automation",
+      "target": "power-automate",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "load-testing",
+      "required_level": 1
+    },
+    {
+      "source": "load-testing",
+      "target": "jmeter",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "webdriverio",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "webdriverio",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "testcafe",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "testcafe",
+      "required_level": 1
+    },
+    {
+      "source": "bdd",
+      "target": "cucumber",
+      "required_level": 2
+    },
+    {
+      "source": "automated-testing",
+      "target": "bdd",
+      "required_level": 2
+    },
+    {
+      "source": "test-pyramid",
+      "target": "jest",
+      "required_level": 2
+    },
+    {
+      "source": "test-pyramid",
+      "target": "cypress",
+      "required_level": 2
+    },
+    {
+      "source": "test-pyramid",
+      "target": "jmeter",
+      "required_level": 2
+    },
+    {
+      "source": "automated-testing",
+      "target": "test-pyramid",
+      "required_level": 1
+    },
+    {
+      "source": "accessibility-testing",
+      "target": "axe-core",
+      "required_level": 2
+    },
+    {
+      "source": "accessibility-standards",
+      "target": "accessibility-testing",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "accessibility-testing",
+      "required_level": 1
+    },
+    {
+      "source": "automated-testing",
+      "target": "percy",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "percy",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "ui-principles",
+      "required_level": 1
+    },
+    {
+      "source": "ui-principles",
+      "target": "wireframing",
+      "required_level": 1
+    },
+    {
+      "source": "wireframing",
+      "target": "prototyping",
+      "required_level": 1
+    },
+    {
+      "source": "prototyping",
+      "target": "figma",
+      "required_level": 1
+    },
+    {
+      "source": "component-architecture",
+      "target": "design-systems",
+      "required_level": 2
+    },
+    {
+      "source": "ui-principles",
+      "target": "design-systems",
+      "required_level": 2
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "mobile-fundamentals",
+      "required_level": 1
+    },
+    {
+      "source": "mobile-fundamentals",
+      "target": "flutter",
+      "required_level": 1
+    },
+    {
+      "source": "dart",
+      "target": "flutter",
+      "required_level": 1
+    },
+    {
+      "source": "mobile-fundamentals",
+      "target": "react-native",
+      "required_level": 1
+    },
+    {
+      "source": "react",
+      "target": "react-native",
+      "required_level": 1
+    },
+    {
+      "source": "mobile-fundamentals",
+      "target": "ios-swift",
+      "required_level": 1
+    },
+    {
+      "source": "swift",
+      "target": "ios-swift",
+      "required_level": 1
+    },
+    {
+      "source": "swift",
+      "target": "swiftui",
+      "required_level": 1
+    },
+    {
+      "source": "mobile-fundamentals",
+      "target": "android-kotlin",
+      "required_level": 1
+    },
+    {
+      "source": "kotlin",
+      "target": "android-kotlin",
+      "required_level": 1
+    },
+    {
+      "source": "kotlin",
+      "target": "jetpack-compose",
+      "required_level": 1
+    },
+    {
+      "source": "mobile-fundamentals",
+      "target": "mobile-app-architecture",
+      "required_level": 1
+    },
+    {
+      "source": "mobile-app-architecture",
+      "target": "flutter",
+      "required_level": 2
+    },
+    {
+      "source": "mobile-app-architecture",
+      "target": "react-native",
+      "required_level": 2
+    },
+    {
+      "source": "mobile-app-architecture",
+      "target": "ios-swift",
+      "required_level": 2
+    },
+    {
+      "source": "mobile-app-architecture",
+      "target": "android-kotlin",
+      "required_level": 2
+    },
+    {
+      "source": "html-css",
+      "target": "cms-fundamentals",
+      "required_level": 1
+    },
+    {
+      "source": "cms-fundamentals",
+      "target": "wordpress",
+      "required_level": 1
+    },
+    {
+      "source": "php",
+      "target": "wordpress",
+      "required_level": 1
+    },
+    {
+      "source": "cms-fundamentals",
+      "target": "webflow",
+      "required_level": 1
+    },
+    {
+      "source": "cms-fundamentals",
+      "target": "shopify",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "shopify",
+      "required_level": 1
+    },
+    {
+      "source": "shopify",
+      "target": "liquid",
+      "required_level": 1
+    },
+    {
+      "source": "shopify",
+      "target": "hydrogen",
+      "required_level": 1
+    },
+    {
+      "source": "shopify",
+      "target": "shopify-pos",
+      "required_level": 1
+    },
+    {
+      "source": "cms-fundamentals",
+      "target": "headless-cms",
+      "required_level": 1
+    },
+    {
+      "source": "headless-cms",
+      "target": "contentful",
+      "required_level": 1
+    },
+    {
+      "source": "headless-cms",
+      "target": "sanity",
+      "required_level": 1
+    },
+    {
+      "source": "headless-cms",
+      "target": "hydrogen",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "contentful",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "sanity",
+      "required_level": 1
+    },
+    {
+      "source": "cms-fundamentals",
+      "target": "hubspot-cms",
+      "required_level": 1
+    },
+    {
+      "source": "hubspot-cms",
+      "target": "hubl",
+      "required_level": 1
+    },
+    {
+      "source": "hubspot-cms",
+      "target": "hubdb",
+      "required_level": 1
+    },
+    {
+      "source": "hubspot-cms",
+      "target": "hubspot-crm",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "netsuite",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "netsuite",
+      "required_level": 1
+    },
+    {
+      "source": "netsuite",
+      "target": "suitescript",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "suitescript",
+      "required_level": 1
+    },
+    {
+      "source": "netsuite",
+      "target": "suitetalk",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "suitetalk",
+      "required_level": 1
+    },
+    {
+      "source": "netsuite",
+      "target": "suiteflow",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "ipaaS",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "algolia",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "twilio",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "sendgrid",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "stripe",
+      "required_level": 1
+    },
+    {
+      "source": "headless-commerce",
+      "target": "hydrogen",
+      "required_level": 1
+    },
+    {
+      "source": "headless-cms",
+      "target": "headless-commerce",
+      "required_level": 1
+    },
+    {
+      "source": "shopify",
+      "target": "headless-commerce",
+      "required_level": 1
+    },
+    {
+      "source": "crm-customization",
+      "target": "hubspot-crm",
+      "required_level": 1
+    },
+    {
+      "source": "api-consumption",
+      "target": "crm-customization",
+      "required_level": 1
+    },
+    {
+      "source": "prog-fundamentals",
+      "target": "distributed-sys",
+      "required_level": 3
+    },
+    {
+      "source": "networking",
+      "target": "distributed-sys",
+      "required_level": 2
+    },
+    {
+      "source": "html-css",
+      "target": "web-performance",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "web-performance",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "component-architecture",
+      "required_level": 1
+    },
+    {
+      "source": "javascript",
+      "target": "component-architecture",
+      "required_level": 1
+    },
+    {
+      "source": "networking",
+      "target": "load-balancing",
+      "required_level": 2
+    },
+    {
+      "source": "cloud-fundamentals",
+      "target": "load-balancing",
+      "required_level": 2
+    },
+    {
+      "source": "observability-ops",
+      "target": "distributed-tracing",
+      "required_level": 2
+    },
+    {
+      "source": "microservices",
+      "target": "distributed-tracing",
+      "required_level": 2
+    },
+    {
+      "source": "containerization",
+      "target": "container-registry",
+      "required_level": 2
+    },
+    {
+      "source": "neural-nets",
+      "target": "computer-vision",
+      "required_level": 1
+    },
+    {
+      "source": "python",
+      "target": "computer-vision",
+      "required_level": 1
+    },
+    {
+      "source": "neural-nets",
+      "target": "sequence-models",
+      "required_level": 1
+    },
+    {
+      "source": "app-security",
+      "target": "security-testing",
+      "required_level": 2
+    },
+    {
+      "source": "threat-modeling",
+      "target": "red-teaming",
+      "required_level": 1
+    },
+    {
+      "source": "html-css",
+      "target": "vercel",
+      "required_level": 1
+    },
+    {
+      "source": "ci-cd",
+      "target": "netlify",
+      "required_level": 1
+    }
+  ],
+  "aspects": [
+    {
+      "parent": "python",
+      "aspect": "oop",
+      "weight": 0.25
+    },
+    {
+      "parent": "python",
+      "aspect": "error-handling",
+      "weight": 0.2
+    },
+    {
+      "parent": "python",
+      "aspect": "async-programming",
+      "weight": 0.15
+    },
+    {
+      "parent": "python",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "python",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "python",
+      "aspect": "profiling",
+      "weight": 0.05
+    },
+    {
+      "parent": "python",
+      "aspect": "perf-optimization",
+      "weight": 0.05
+    },
+    {
+      "parent": "javascript",
+      "aspect": "functional-programming",
+      "weight": 0.2
+    },
+    {
+      "parent": "javascript",
+      "aspect": "async-programming",
+      "weight": 0.25
+    },
+    {
+      "parent": "javascript",
+      "aspect": "error-handling",
+      "weight": 0.15
+    },
+    {
+      "parent": "javascript",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "javascript",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "javascript",
+      "aspect": "dependency-management",
+      "weight": 0.1
+    },
+    {
+      "parent": "typescript",
+      "aspect": "oop",
+      "weight": 0.25
+    },
+    {
+      "parent": "typescript",
+      "aspect": "async-programming",
+      "weight": 0.2
+    },
+    {
+      "parent": "typescript",
+      "aspect": "functional-programming",
+      "weight": 0.15
+    },
+    {
+      "parent": "typescript",
+      "aspect": "error-handling",
+      "weight": 0.15
+    },
+    {
+      "parent": "typescript",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "typescript",
+      "aspect": "code-quality",
+      "weight": 0.1
+    },
+    {
+      "parent": "java",
+      "aspect": "oop",
+      "weight": 0.3
+    },
+    {
+      "parent": "java",
+      "aspect": "error-handling",
+      "weight": 0.15
+    },
+    {
+      "parent": "java",
+      "aspect": "concurrency",
+      "weight": 0.15
+    },
+    {
+      "parent": "java",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "java",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "java",
+      "aspect": "dependency-management",
+      "weight": 0.1
+    },
+    {
+      "parent": "csharp",
+      "aspect": "oop",
+      "weight": 0.3
+    },
+    {
+      "parent": "csharp",
+      "aspect": "error-handling",
+      "weight": 0.15
+    },
+    {
+      "parent": "csharp",
+      "aspect": "concurrency",
+      "weight": 0.15
+    },
+    {
+      "parent": "csharp",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "csharp",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "csharp",
+      "aspect": "dependency-management",
+      "weight": 0.1
+    },
+    {
+      "parent": "go",
+      "aspect": "error-handling",
+      "weight": 0.25
+    },
+    {
+      "parent": "go",
+      "aspect": "concurrency",
+      "weight": 0.3
+    },
+    {
+      "parent": "go",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "go",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "go",
+      "aspect": "perf-optimization",
+      "weight": 0.1
+    },
+    {
+      "parent": "go",
+      "aspect": "profiling",
+      "weight": 0.05
+    },
+    {
+      "parent": "ruby",
+      "aspect": "oop",
+      "weight": 0.3
+    },
+    {
+      "parent": "ruby",
+      "aspect": "error-handling",
+      "weight": 0.15
+    },
+    {
+      "parent": "ruby",
+      "aspect": "testing-basics",
+      "weight": 0.2
+    },
+    {
+      "parent": "ruby",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "ruby",
+      "aspect": "dependency-management",
+      "weight": 0.1
+    },
+    {
+      "parent": "ruby",
+      "aspect": "async-programming",
+      "weight": 0.1
+    },
+    {
+      "parent": "php",
+      "aspect": "oop",
+      "weight": 0.3
+    },
+    {
+      "parent": "php",
+      "aspect": "error-handling",
+      "weight": 0.15
+    },
+    {
+      "parent": "php",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "php",
+      "aspect": "code-quality",
+      "weight": 0.15
+    },
+    {
+      "parent": "php",
+      "aspect": "dependency-management",
+      "weight": 0.15
+    },
+    {
+      "parent": "php",
+      "aspect": "async-programming",
+      "weight": 0.1
+    },
+    {
+      "parent": "react",
+      "aspect": "component-architecture",
+      "weight": 0.3
+    },
+    {
+      "parent": "react",
+      "aspect": "state-management-concept",
+      "weight": 0.25
+    },
+    {
+      "parent": "react",
+      "aspect": "client-side-routing",
+      "weight": 0.15
+    },
+    {
+      "parent": "react",
+      "aspect": "form-validation",
+      "weight": 0.15
+    },
+    {
+      "parent": "react",
+      "aspect": "web-performance",
+      "weight": 0.15
+    },
+    {
+      "parent": "angular",
+      "aspect": "component-architecture",
+      "weight": 0.25
+    },
+    {
+      "parent": "angular",
+      "aspect": "dependency-injection",
+      "weight": 0.2
+    },
+    {
+      "parent": "angular",
+      "aspect": "state-management-concept",
+      "weight": 0.2
+    },
+    {
+      "parent": "angular",
+      "aspect": "client-side-routing",
+      "weight": 0.2
+    },
+    {
+      "parent": "angular",
+      "aspect": "form-validation",
+      "weight": 0.15
+    },
+    {
+      "parent": "django",
+      "aspect": "mvc",
+      "weight": 0.3
+    },
+    {
+      "parent": "django",
+      "aspect": "orm",
+      "weight": 0.25
+    },
+    {
+      "parent": "django",
+      "aspect": "authentication",
+      "weight": 0.15
+    },
+    {
+      "parent": "django",
+      "aspect": "authorization",
+      "weight": 0.1
+    },
+    {
+      "parent": "django",
+      "aspect": "database-transactions",
+      "weight": 0.1
+    },
+    {
+      "parent": "django",
+      "aspect": "logging",
+      "weight": 0.1
+    },
+    {
+      "parent": "rails",
+      "aspect": "mvc",
+      "weight": 0.35
+    },
+    {
+      "parent": "rails",
+      "aspect": "orm",
+      "weight": 0.25
+    },
+    {
+      "parent": "rails",
+      "aspect": "authentication",
+      "weight": 0.15
+    },
+    {
+      "parent": "rails",
+      "aspect": "database-transactions",
+      "weight": 0.15
+    },
+    {
+      "parent": "rails",
+      "aspect": "logging",
+      "weight": 0.1
+    },
+    {
+      "parent": "spring-boot",
+      "aspect": "dependency-injection",
+      "weight": 0.3
+    },
+    {
+      "parent": "spring-boot",
+      "aspect": "mvc",
+      "weight": 0.2
+    },
+    {
+      "parent": "spring-boot",
+      "aspect": "authentication",
+      "weight": 0.15
+    },
+    {
+      "parent": "spring-boot",
+      "aspect": "database-transactions",
+      "weight": 0.15
+    },
+    {
+      "parent": "spring-boot",
+      "aspect": "logging",
+      "weight": 0.1
+    },
+    {
+      "parent": "spring-boot",
+      "aspect": "caching",
+      "weight": 0.1
+    },
+    {
+      "parent": "automated-testing",
+      "aspect": "tdd",
+      "weight": 0.25
+    },
+    {
+      "parent": "automated-testing",
+      "aspect": "test-pyramid",
+      "weight": 0.25
+    },
+    {
+      "parent": "automated-testing",
+      "aspect": "bdd",
+      "weight": 0.2
+    },
+    {
+      "parent": "automated-testing",
+      "aspect": "contract-testing",
+      "weight": 0.15
+    },
+    {
+      "parent": "automated-testing",
+      "aspect": "load-testing",
+      "weight": 0.15
+    },
+    {
+      "parent": "ci-cd",
+      "aspect": "automated-testing",
+      "weight": 0.35
+    },
+    {
+      "parent": "ci-cd",
+      "aspect": "blue-green-deployment",
+      "weight": 0.25
+    },
+    {
+      "parent": "ci-cd",
+      "aspect": "secret-management",
+      "weight": 0.2
+    },
+    {
+      "parent": "ci-cd",
+      "aspect": "api-testing",
+      "weight": 0.2
+    },
+    {
+      "parent": "orchestration",
+      "aspect": "kubernetes",
+      "weight": 0.4
+    },
+    {
+      "parent": "orchestration",
+      "aspect": "helm",
+      "weight": 0.25
+    },
+    {
+      "parent": "orchestration",
+      "aspect": "gitops",
+      "weight": 0.2
+    },
+    {
+      "parent": "orchestration",
+      "aspect": "service-mesh",
+      "weight": 0.15
+    },
+    {
+      "parent": "llm-foundations",
+      "aspect": "prompt-engineering",
+      "weight": 0.25
+    },
+    {
+      "parent": "llm-foundations",
+      "aspect": "embeddings",
+      "weight": 0.25
+    },
+    {
+      "parent": "llm-foundations",
+      "aspect": "llm-api-integration",
+      "weight": 0.25
+    },
+    {
+      "parent": "llm-foundations",
+      "aspect": "ai-safety",
+      "weight": 0.15
+    },
+    {
+      "parent": "llm-foundations",
+      "aspect": "eval-frameworks",
+      "weight": 0.1
+    },
+    {
+      "parent": "rag",
+      "aspect": "embeddings",
+      "weight": 0.4
+    },
+    {
+      "parent": "rag",
+      "aspect": "vector-db",
+      "weight": 0.35
+    },
+    {
+      "parent": "rag",
+      "aspect": "llm-api-integration",
+      "weight": 0.25
+    },
+    {
+      "parent": "state-management-concept",
+      "aspect": "state-management",
+      "weight": 0.5
+    },
+    {
+      "parent": "state-management-concept",
+      "aspect": "redux-zustand",
+      "weight": 0.5
+    },
+    {
+      "parent": "nodejs",
+      "aspect": "async-programming",
+      "weight": 0.3
+    },
+    {
+      "parent": "nodejs",
+      "aspect": "error-handling",
+      "weight": 0.2
+    },
+    {
+      "parent": "nodejs",
+      "aspect": "dependency-management",
+      "weight": 0.2
+    },
+    {
+      "parent": "nodejs",
+      "aspect": "testing-basics",
+      "weight": 0.15
+    },
+    {
+      "parent": "nodejs",
+      "aspect": "logging",
+      "weight": 0.15
+    },
+    {
+      "parent": "vuejs",
+      "aspect": "component-architecture",
+      "weight": 0.35
+    },
+    {
+      "parent": "vuejs",
+      "aspect": "state-management-concept",
+      "weight": 0.3
+    },
+    {
+      "parent": "vuejs",
+      "aspect": "form-validation",
+      "weight": 0.2
+    },
+    {
+      "parent": "vuejs",
+      "aspect": "client-side-routing",
+      "weight": 0.15
+    },
+    {
+      "parent": "flutter",
+      "aspect": "component-architecture",
+      "weight": 0.35
+    },
+    {
+      "parent": "flutter",
+      "aspect": "state-management-concept",
+      "weight": 0.25
+    },
+    {
+      "parent": "flutter",
+      "aspect": "automated-testing",
+      "weight": 0.2
+    },
+    {
+      "parent": "flutter",
+      "aspect": "form-validation",
+      "weight": 0.2
+    },
+    {
+      "parent": "react-native",
+      "aspect": "component-architecture",
+      "weight": 0.35
+    },
+    {
+      "parent": "react-native",
+      "aspect": "state-management-concept",
+      "weight": 0.3
+    },
+    {
+      "parent": "react-native",
+      "aspect": "automated-testing",
+      "weight": 0.2
+    },
+    {
+      "parent": "react-native",
+      "aspect": "api-consumption",
+      "weight": 0.15
+    },
+    {
+      "parent": "fastapi",
+      "aspect": "authentication",
+      "weight": 0.25
+    },
+    {
+      "parent": "fastapi",
+      "aspect": "authorization",
+      "weight": 0.2
+    },
+    {
+      "parent": "fastapi",
+      "aspect": "api-testing",
+      "weight": 0.2
+    },
+    {
+      "parent": "fastapi",
+      "aspect": "database-transactions",
+      "weight": 0.2
+    },
+    {
+      "parent": "fastapi",
+      "aspect": "logging",
+      "weight": 0.15
+    },
+    {
+      "parent": "express",
+      "aspect": "authentication",
+      "weight": 0.25
+    },
+    {
+      "parent": "express",
+      "aspect": "logging",
+      "weight": 0.2
+    },
+    {
+      "parent": "express",
+      "aspect": "error-handling",
+      "weight": 0.2
+    },
+    {
+      "parent": "express",
+      "aspect": "api-testing",
+      "weight": 0.2
+    },
+    {
+      "parent": "express",
+      "aspect": "rate-limiting",
+      "weight": 0.15
+    },
+    {
+      "parent": "nextjs",
+      "aspect": "web-performance",
+      "weight": 0.3
+    },
+    {
+      "parent": "nextjs",
+      "aspect": "client-side-routing",
+      "weight": 0.25
+    },
+    {
+      "parent": "nextjs",
+      "aspect": "api-consumption",
+      "weight": 0.25
+    },
+    {
+      "parent": "nextjs",
+      "aspect": "form-validation",
+      "weight": 0.2
+    },
+    {
+      "parent": "supabase",
+      "aspect": "authentication",
+      "weight": 0.3
+    },
+    {
+      "parent": "supabase",
+      "aspect": "database-transactions",
+      "weight": 0.25
+    },
+    {
+      "parent": "supabase",
+      "aspect": "authorization",
+      "weight": 0.2
+    },
+    {
+      "parent": "supabase",
+      "aspect": "api-testing",
+      "weight": 0.25
+    },
+    {
+      "parent": "graphql",
+      "aspect": "api-design",
+      "weight": 0.3
+    },
+    {
+      "parent": "graphql",
+      "aspect": "api-testing",
+      "weight": 0.25
+    },
+    {
+      "parent": "graphql",
+      "aspect": "api-security",
+      "weight": 0.25
+    },
+    {
+      "parent": "graphql",
+      "aspect": "api-documentation",
+      "weight": 0.2
+    },
+    {
+      "parent": "postgres",
+      "aspect": "data-modeling",
+      "weight": 0.4
+    },
+    {
+      "parent": "postgres",
+      "aspect": "data-quality",
+      "weight": 0.25
+    },
+    {
+      "parent": "postgres",
+      "aspect": "logging",
+      "weight": 0.15
+    },
+    {
+      "parent": "postgres",
+      "aspect": "secret-management",
+      "weight": 0.2
+    },
+    {
+      "parent": "langchain",
+      "aspect": "prompt-engineering",
+      "weight": 0.3
+    },
+    {
+      "parent": "langchain",
+      "aspect": "rag",
+      "weight": 0.25
+    },
+    {
+      "parent": "langchain",
+      "aspect": "agentic-orchestration",
+      "weight": 0.2
+    },
+    {
+      "parent": "langchain",
+      "aspect": "eval-frameworks",
+      "weight": 0.25
+    },
+    {
+      "parent": "airflow",
+      "aspect": "data-quality",
+      "weight": 0.3
+    },
+    {
+      "parent": "airflow",
+      "aspect": "logging",
+      "weight": 0.25
+    },
+    {
+      "parent": "airflow",
+      "aspect": "incident-response",
+      "weight": 0.25
+    },
+    {
+      "parent": "airflow",
+      "aspect": "message-queueing",
+      "weight": 0.2
+    },
+    {
+      "parent": "spark",
+      "aspect": "stream-processing",
+      "weight": 0.35
+    },
+    {
+      "parent": "spark",
+      "aspect": "data-wrangling",
+      "weight": 0.25
+    },
+    {
+      "parent": "spark",
+      "aspect": "data-quality",
+      "weight": 0.2
+    },
+    {
+      "parent": "spark",
+      "aspect": "perf-optimization",
+      "weight": 0.2
+    },
+    {
+      "parent": "incident-response",
+      "aspect": "log-aggregation",
+      "weight": 0.3
+    },
+    {
+      "parent": "incident-response",
+      "aspect": "distributed-tracing",
+      "weight": 0.3
+    },
+    {
+      "parent": "incident-response",
+      "aspect": "siem",
+      "weight": 0.2
+    },
+    {
+      "parent": "incident-response",
+      "aspect": "pagerduty",
+      "weight": 0.2
+    },
+    {
+      "parent": "mlops",
+      "aspect": "experiment-tracking",
+      "weight": 0.25
+    },
+    {
+      "parent": "mlops",
+      "aspect": "model-serving",
+      "weight": 0.25
+    },
+    {
+      "parent": "mlops",
+      "aspect": "ml-observability",
+      "weight": 0.25
+    },
+    {
+      "parent": "mlops",
+      "aspect": "mlflow",
+      "weight": 0.25
+    },
+    {
+      "parent": "applied-ml",
+      "aspect": "feature-engineering",
+      "weight": 0.25
+    },
+    {
+      "parent": "applied-ml",
+      "aspect": "model-evaluation",
+      "weight": 0.25
+    },
+    {
+      "parent": "applied-ml",
+      "aspect": "data-wrangling",
+      "weight": 0.2
+    },
+    {
+      "parent": "applied-ml",
+      "aspect": "cross-validation",
+      "weight": 0.15
+    },
+    {
+      "parent": "applied-ml",
+      "aspect": "experiment-tracking",
+      "weight": 0.15
+    },
+    {
+      "parent": "docker",
+      "aspect": "ci-cd",
+      "weight": 0.35
+    },
+    {
+      "parent": "docker",
+      "aspect": "secret-management",
+      "weight": 0.25
+    },
+    {
+      "parent": "docker",
+      "aspect": "logging",
+      "weight": 0.2
+    },
+    {
+      "parent": "docker",
+      "aspect": "linux-fundamentals",
+      "weight": 0.2
+    },
+    {
+      "parent": "kubernetes",
+      "aspect": "helm",
+      "weight": 0.3
+    },
+    {
+      "parent": "kubernetes",
+      "aspect": "gitops",
+      "weight": 0.25
+    },
+    {
+      "parent": "kubernetes",
+      "aspect": "blue-green-deployment",
+      "weight": 0.2
+    },
+    {
+      "parent": "kubernetes",
+      "aspect": "secret-management",
+      "weight": 0.15
+    },
+    {
+      "parent": "kubernetes",
+      "aspect": "observability-ops",
+      "weight": 0.1
+    },
+    {
+      "parent": "iac",
+      "aspect": "terraform",
+      "weight": 0.4
+    },
+    {
+      "parent": "iac",
+      "aspect": "pulumi",
+      "weight": 0.25
+    },
+    {
+      "parent": "iac",
+      "aspect": "gitops",
+      "weight": 0.2
+    },
+    {
+      "parent": "iac",
+      "aspect": "secret-management",
+      "weight": 0.15
+    },
+    {
+      "parent": "aws",
+      "aspect": "secret-management",
+      "weight": 0.3
+    },
+    {
+      "parent": "aws",
+      "aspect": "load-balancing",
+      "weight": 0.25
+    },
+    {
+      "parent": "aws",
+      "aspect": "serverless-arch",
+      "weight": 0.25
+    },
+    {
+      "parent": "aws",
+      "aspect": "logging",
+      "weight": 0.2
+    },
+    {
+      "parent": "azure",
+      "aspect": "secret-management",
+      "weight": 0.3
+    },
+    {
+      "parent": "azure",
+      "aspect": "serverless-arch",
+      "weight": 0.2
+    },
+    {
+      "parent": "azure",
+      "aspect": "load-balancing",
+      "weight": 0.2
+    },
+    {
+      "parent": "azure",
+      "aspect": "logging",
+      "weight": 0.2
+    },
+    {
+      "parent": "azure",
+      "aspect": "azure-devops",
+      "weight": 0.1
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+Priya Natarajan
+priya.natarajan88@example.com | +1 646 555 0199
+New York, NY | linkedin.com/in/priyanatarajan
+
+SUMMARY
+Senior Frontend Engineer with 7 years of experience building consumer-facing
+React applications. Strong focus on performance, accessibility, and design
+systems. Enjoys mentoring junior engineers.
+
+EXPERIENCE
+Senior Frontend Engineer - Company A (Mar 2021 - present)
+- Led the migration of a 200k-LOC React app from class components to hooks.
+- Built and maintain the company's shared component library (used by 4
+  product teams).
+- Mentored 3 junior engineers; ran the frontend guild's biweekly review.
+- Improved Core Web Vitals LCP from 4.1s to 1.8s on the main product surface.
+
+Frontend Engineer - Company C (Jul 2018 - Feb 2021)
+- Built customer-facing dashboard features in React + TypeScript.
+- Introduced Storybook and visual regression testing to the frontend stack.
+
+EDUCATION
+B.S. Computer Science - Coastal Tech University (2018)
+
+SKILLS
+React, TypeScript, JavaScript, CSS, Accessibility (WCAG), Webpack, Jest,
+Storybook, Design Systems, Performance Optimization

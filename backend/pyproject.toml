@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "skill-gap-system"
+version = "0.1.0"
+description = "Resume/JD parsing and skill gap analysis"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.110",
+    "uvicorn[standard]>=0.29",
+    "pydantic>=2.6",
+    "pydantic-settings>=2.2",
+    "python-dotenv>=1.0",
+    "httpx>=0.27",
+    "PyYAML>=6.0",
+    "pypdf>=4.0",
+    "python-docx>=1.1",
+    "python-multipart>=0.0.9",
+    "SQLAlchemy>=2.0",
+    "supabase>=2.31,<3",
+]
+
+[project.optional-dependencies]
+# Only needed when DATABASE_URL points at Postgres for shared LLM state.
+postgres = ["psycopg[binary]>=3.1"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.vercel]
+entrypoint = "src.skill_gap_system.api.main:app"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]

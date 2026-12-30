@@ -1,0 +1,23 @@
+Associate Product Manager
+
+Department: Product
+We're looking for an Associate Product Manager to own a defined product
+surface end-to-end, working closely with design and engineering. Strong
+candidates often come from adjacent roles (support, sales engineering,
+analytics) with a track record of translating user pain points into
+shipped improvements.
+
+Responsibilities:
+- Own the roadmap for a specific product surface
+- Translate customer feedback and support themes into prioritized product
+  requirements
+- Partner daily with design and engineering through the full product
+  lifecycle
+- Define and track success metrics for shipped features
+
+Requirements:
+- 2+ years in a customer-facing or analytical role with direct exposure to
+  user pain points
+- Demonstrated ability to influence a roadmap without formal authority
+- Comfortable with basic SQL for metrics tracking
+- Excellent written and verbal communication skills

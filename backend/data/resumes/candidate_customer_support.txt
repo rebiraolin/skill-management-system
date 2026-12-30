@@ -1,0 +1,26 @@
+Jamie Lee
+jamie.lee.cs@example.com | (206) 555-0133
+Seattle, WA
+
+SUMMARY
+Customer Support Specialist with 4 years of experience in high-volume SaaS
+support, known for turning recurring support themes into product feedback.
+Interested in moving toward product management.
+
+EXPERIENCE
+Senior Customer Support Specialist - Company A (Feb 2022 - present)
+- Resolve 40-50 tickets/day across chat and email for a B2B SaaS product,
+  maintaining a 96% CSAT score.
+- Built and maintain the team's internal FAQ/macro library.
+- Run a monthly "voice of customer" report for the product team, directly
+  informing 2 shipped roadmap items in the last year.
+
+Customer Support Specialist - Company E (Jan 2020 - Jan 2022)
+- Handled tier-1 support tickets and escalations for a consumer mobile app.
+
+EDUCATION
+B.A. Communications - Lakeside University (2019)
+
+SKILLS
+Zendesk, Intercom, SQL (basic), Customer Research, Stakeholder Communication,
+Process Documentation

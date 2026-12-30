@@ -1,0 +1,437 @@
+/* ============================================================
+   SKILL GRAPH + INSTRUMENT PANEL CSS
+   Retokenized to the shadcn semantic variables. Must be imported
+   AFTER index.css (cascade wins for d3 rules).
+
+   d3 applies a color class to each <g class="node">; the
+   --fill/--stroke/--text/--value custom properties below are read
+   by the generic selectors, so each ramp is declared once. Vars
+   are declared unscoped so legend squares (.dot.X) read the same
+   values as their nodes.
+
+   The :root ramp variables (--graph-*) are the single source for
+   both the CSS classes here and the JS-side inline fills in
+   GraphView (read via chartTheme.js resolveGraphRamps()).
+   ============================================================ */
+
+:root {
+  /* Expertise level 0-5: card surface -> primary */
+  --graph-level-0: color-mix(in oklab, var(--primary) 6%, var(--card));
+  --graph-level-1: color-mix(in oklab, var(--primary) 16%, var(--card));
+  --graph-level-2: color-mix(in oklab, var(--primary) 34%, var(--card));
+  --graph-level-3: color-mix(in oklab, var(--primary) 62%, var(--card));
+  --graph-level-4: var(--primary);
+  --graph-level-5: color-mix(in oklab, var(--primary) 78%, black);
+  --graph-level-stroke-0: color-mix(in oklab, var(--muted-foreground) 60%, var(--card));
+  --graph-level-stroke-1: color-mix(in oklab, var(--primary) 45%, var(--card));
+  --graph-level-stroke-2: var(--primary);
+  --graph-level-stroke-3: color-mix(in oklab, var(--primary) 85%, black);
+  --graph-level-stroke-4: color-mix(in oklab, var(--primary) 78%, black);
+  --graph-level-stroke-5: color-mix(in oklab, var(--primary) 55%, black);
+
+  /* Demand 1-5: card surface -> chart-2 (success hue) */
+  --graph-demand-1: color-mix(in oklab, var(--chart-2) 14%, var(--card));
+  --graph-demand-2: color-mix(in oklab, var(--chart-2) 32%, var(--card));
+  --graph-demand-3: color-mix(in oklab, var(--chart-2) 58%, var(--card));
+  --graph-demand-4: color-mix(in oklab, var(--chart-2) 85%, var(--card));
+  --graph-demand-5: color-mix(in oklab, var(--chart-2) 75%, black);
+  --graph-demand-stroke-1: color-mix(in oklab, var(--chart-2) 50%, var(--card));
+  --graph-demand-stroke-2: color-mix(in oklab, var(--chart-2) 70%, var(--card));
+  --graph-demand-stroke-3: color-mix(in oklab, var(--chart-2) 60%, black);
+  --graph-demand-stroke-4: color-mix(in oklab, var(--chart-2) 70%, black);
+  --graph-demand-stroke-5: color-mix(in oklab, var(--chart-2) 55%, black);
+}
+
+.node {
+  --fill: var(--card);
+  --stroke: var(--border);
+  --text: var(--foreground);
+  --value: var(--muted-foreground);
+  cursor: pointer;
+  transition: opacity 0.3s;
+}
+.node.dim {
+  opacity: 0.15;
+}
+.node rect.node-fill-left,
+.node rect.node-fill-right {
+  fill: var(--fill);
+  stroke: none;
+}
+.node rect.node-border {
+  fill: none;
+  stroke: var(--stroke);
+  stroke-width: 2px;
+}
+.node .node-text {
+  fill: var(--text);
+  font-size: 11px;
+  font-weight: 600;
+  pointer-events: none;
+}
+.node .node-value {
+  fill: var(--value);
+  font-size: 8.5px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  pointer-events: none;
+}
+.node rect.node-border,
+.node rect.node-fill-left,
+.node rect.node-fill-right {
+  transition:
+    fill 0.3s ease,
+    stroke 0.3s ease,
+    opacity 0.3s ease;
+}
+.node:not(.dim):hover rect.node-border {
+  stroke-width: 3px;
+}
+
+.edge {
+  --edge: color-mix(in oklab, var(--muted-foreground) 55%, var(--card));
+  fill: none;
+  stroke: var(--edge);
+  stroke-width: 1.6px;
+  transition:
+    stroke 0.3s,
+    stroke-width 0.3s,
+    opacity 0.3s;
+}
+.edge.related {
+  stroke-width: 1.1px;
+  stroke-opacity: 0.4;
+  stroke-dasharray: 1, 4;
+}
+.edge.active {
+  --edge: var(--foreground);
+  stroke-width: 2.5px;
+  stroke-opacity: 1;
+}
+.edge.ready {
+  --edge: var(--chart-2);
+  stroke-width: 2.2px;
+  stroke-opacity: 0.85;
+}
+.edge.partial {
+  --edge: var(--chart-4);
+  stroke-width: 2px;
+  stroke-opacity: 0.75;
+  stroke-dasharray: 4, 4;
+}
+.edge.inspect-edge {
+  --edge: var(--destructive);
+  stroke-width: 3px;
+  stroke-opacity: 1;
+}
+.edge.dim {
+  stroke-opacity: 0.12;
+}
+.edge:hover {
+  stroke-opacity: 1;
+}
+
+/* ---- Node ramps ------------------------------------------- */
+
+/* Expertise level 0-5 */
+.level-0 {
+  --fill: var(--graph-level-0);
+  --stroke: var(--graph-level-stroke-0);
+}
+.level-1 {
+  --fill: var(--graph-level-1);
+  --stroke: var(--graph-level-stroke-1);
+}
+.level-2 {
+  --fill: var(--graph-level-2);
+  --stroke: var(--graph-level-stroke-2);
+}
+.level-3 {
+  --fill: var(--graph-level-3);
+  --stroke: var(--graph-level-stroke-3);
+}
+.level-4 {
+  --fill: var(--graph-level-4);
+  --stroke: var(--graph-level-stroke-4);
+  --text: var(--primary-foreground);
+  --value: rgba(255, 255, 255, 0.9);
+}
+.level-5 {
+  --fill: var(--graph-level-5);
+  --stroke: var(--graph-level-stroke-5);
+  --text: var(--primary-foreground);
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+/* Demand 1-5 */
+.demand-1 {
+  --fill: var(--graph-demand-1);
+  --stroke: var(--graph-demand-stroke-1);
+}
+.demand-2 {
+  --fill: var(--graph-demand-2);
+  --stroke: var(--graph-demand-stroke-2);
+}
+.demand-3 {
+  --fill: var(--graph-demand-3);
+  --stroke: var(--graph-demand-stroke-3);
+}
+.demand-4 {
+  --fill: var(--graph-demand-4);
+  --stroke: var(--graph-demand-stroke-4);
+}
+.demand-5 {
+  --fill: var(--graph-demand-5);
+  --stroke: var(--graph-demand-stroke-5);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+/* Employee states */
+.node.gap .node-border {
+  stroke: var(--destructive) !important;
+  stroke-width: 3px !important;
+}
+.acquired {
+  --fill: var(--foreground);
+  --stroke: var(--foreground);
+  --text: var(--background);
+  --value: var(--background);
+}
+.unlocked {
+  --fill: var(--chart-2);
+  --stroke: color-mix(in oklab, var(--chart-2) 70%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+.partially-ready {
+  --fill: color-mix(in oklab, var(--chart-4) 20%, var(--card));
+  --stroke: var(--chart-4);
+}
+.node.partially-ready .node-border {
+  stroke-width: 2.2px;
+}
+.locked {
+  --fill: var(--muted);
+  --stroke: var(--border);
+}
+.node.locked .node-border {
+  stroke-width: 1.8px;
+}
+.alternative {
+  --fill: color-mix(in oklab, var(--primary) 12%, var(--card));
+  --stroke: var(--primary);
+}
+.node.alternative .node-border {
+  stroke-dasharray: 4, 3;
+  stroke-width: 1.5px;
+}
+.inspect-target {
+  --fill: var(--primary);
+  --stroke: color-mix(in oklab, var(--primary) 78%, black);
+  --text: var(--primary-foreground);
+  --value: var(--primary-foreground);
+}
+.node.inspect-target .node-border {
+  stroke-width: 3px;
+}
+.inspect-missing {
+  --fill: color-mix(in oklab, var(--destructive) 12%, var(--card));
+  --stroke: var(--destructive);
+  --text: var(--destructive);
+  --value: var(--destructive);
+}
+.node.inspect-missing .node-border {
+  stroke-width: 2.5px;
+}
+
+/* L&D fallback ramps (continuous specs override fills inline) */
+.lnd-unlock-1 {
+  --fill: var(--graph-level-2);
+  --stroke: var(--graph-level-stroke-2);
+}
+.lnd-unlock-2 {
+  --fill: var(--graph-level-3);
+  --stroke: var(--graph-level-stroke-3);
+}
+.lnd-unlock-3 {
+  --fill: var(--graph-level-4);
+  --stroke: var(--graph-level-stroke-4);
+  --text: var(--primary-foreground);
+  --value: rgba(255, 255, 255, 0.9);
+}
+.lnd-unlock-4 {
+  --fill: var(--graph-level-5);
+  --stroke: var(--graph-level-stroke-5);
+  --text: var(--primary-foreground);
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+.lnd-prio-1 {
+  --fill: color-mix(in oklab, var(--destructive) 18%, var(--card));
+  --stroke: color-mix(in oklab, var(--destructive) 55%, var(--card));
+}
+.lnd-prio-2 {
+  --fill: color-mix(in oklab, var(--destructive) 45%, var(--card));
+  --stroke: var(--destructive);
+}
+.lnd-prio-3 {
+  --fill: var(--destructive);
+  --stroke: color-mix(in oklab, var(--destructive) 65%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+.lnd-prio-4 {
+  --fill: color-mix(in oklab, var(--destructive) 70%, black);
+  --stroke: color-mix(in oklab, var(--destructive) 45%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+.lnd-gapreq-1 {
+  --fill: color-mix(in oklab, var(--chart-4) 20%, var(--card));
+  --stroke: color-mix(in oklab, var(--chart-4) 60%, var(--card));
+}
+.lnd-gapreq-2 {
+  --fill: color-mix(in oklab, var(--chart-4) 45%, var(--card));
+  --stroke: var(--chart-4);
+}
+.lnd-gapreq-3 {
+  --fill: color-mix(in oklab, var(--chart-4) 75%, var(--card));
+  --stroke: color-mix(in oklab, var(--chart-4) 60%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+.lnd-gapreq-4 {
+  --fill: color-mix(in oklab, var(--chart-4) 65%, black);
+  --stroke: color-mix(in oklab, var(--chart-4) 40%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+.lnd-shallow-1 {
+  --fill: color-mix(in oklab, var(--muted-foreground) 18%, var(--card));
+  --stroke: var(--border);
+}
+.lnd-shallow-2 {
+  --fill: color-mix(in oklab, var(--muted-foreground) 50%, var(--card));
+  --stroke: var(--muted-foreground);
+}
+.lnd-shallow-3 {
+  --fill: var(--muted-foreground);
+  --stroke: color-mix(in oklab, var(--muted-foreground) 60%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+.lnd-risk-critical {
+  --fill: color-mix(in oklab, var(--destructive) 70%, black);
+  --stroke: var(--destructive);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+.node.lnd-risk-critical .node-border {
+  stroke-width: 2.6px;
+}
+.lnd-risk-high {
+  --fill: color-mix(in oklab, var(--destructive) 45%, var(--card));
+  --stroke: color-mix(in oklab, var(--destructive) 70%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+.node.lnd-risk-high .node-border {
+  stroke-width: 2.4px;
+}
+
+.lnd-cov-1 {
+  --fill: var(--destructive);
+  --stroke: color-mix(in oklab, var(--destructive) 65%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+.node.lnd-cov-1 .node-border {
+  stroke-width: 2.6px;
+}
+.lnd-cov-2 {
+  --fill: color-mix(in oklab, var(--destructive) 40%, var(--card));
+  --stroke: var(--destructive);
+}
+.lnd-cov-3 {
+  --fill: color-mix(in oklab, var(--destructive) 15%, var(--card));
+  --stroke: color-mix(in oklab, var(--destructive) 55%, var(--card));
+}
+.lnd-cov-4 {
+  --fill: color-mix(in oklab, var(--chart-2) 45%, var(--card));
+  --stroke: color-mix(in oklab, var(--chart-2) 60%, black);
+}
+.lnd-cov-5 {
+  --fill: var(--chart-2);
+  --stroke: color-mix(in oklab, var(--chart-2) 75%, black);
+  --text: #fff;
+  --value: rgba(255, 255, 255, 0.9);
+}
+
+.lnd-cat-member {
+  --fill: var(--secondary);
+  --stroke: var(--muted-foreground);
+}
+.node.lnd-cat-member .node-border {
+  stroke-width: 1.8px;
+}
+
+.node.search-hit .node-border {
+  stroke: var(--primary) !important;
+  stroke-width: 2.8px !important;
+  filter: drop-shadow(0 0 4px color-mix(in oklab, var(--primary) 40%, transparent));
+}
+
+/* Legend dots read the same --fill as the nodes */
+.dot {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background: var(--fill, var(--foreground));
+}
+.dot.level-0 {
+  --fill: var(--graph-level-0);
+  box-shadow: inset 0 0 0 1px var(--graph-level-stroke-0);
+}
+.dot.lnd-gap-dot {
+  --fill: var(--card);
+  box-shadow: inset 0 0 0 2px var(--destructive);
+}
+.dot.lnd-category-dot {
+  --fill: var(--foreground);
+}
+
+/* ============================================================
+   GRAPH SIDE PANEL (instrument sidebar)
+   ============================================================ */
+
+#panel {
+  width: 400px;
+  flex-shrink: 0;
+  height: 100%;
+  overflow-y: auto;
+  background: var(--card);
+  border-left: 1px solid var(--border);
+  padding: 16px;
+  font-size: 12px;
+  color: var(--card-foreground);
+}
+
+#panel-body {
+  animation: rise-in 0.3s cubic-bezier(0.22, 0.9, 0.3, 1) backwards;
+}
+
+@media (max-width: 880px) {
+  #panel {
+    width: min(380px, 46vw);
+  }
+}
+@media (max-width: 680px) {
+  #panel {
+    width: 48vw;
+  }
+}

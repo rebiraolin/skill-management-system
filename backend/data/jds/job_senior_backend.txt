@@ -1,0 +1,18 @@
+Senior Backend Engineer
+
+Department: Engineering
+We're looking for a Senior Backend Engineer to own the design and
+reliability of core backend services. You'll lead system-design discussions,
+mentor junior engineers, and drive improvements to our service architecture.
+
+Responsibilities:
+- Lead design of new backend services and major features end-to-end
+- Mentor junior and mid-level engineers
+- Drive reliability and performance improvements across backend systems
+- Participate in and improve on-call practices
+
+Requirements:
+- 5+ years of backend engineering experience
+- Strong Python skills; experience with FastAPI or Django
+- Experience with relational databases at scale
+- Track record of mentoring other engineers

@@ -1,0 +1,27 @@
+Alex Morgan
+alex.morgan.dev@example.com | (415) 555-0182 | linkedin.com/in/alexmorgandev
+San Francisco, CA
+
+SUMMARY
+Junior Backend Engineer with 2 years of experience building REST APIs and
+internal services in Python. Comfortable with relational databases and
+containerized deployments. Looking to grow into more system-design-heavy
+work.
+
+EXPERIENCE
+Junior Backend Engineer - Company A (Jun 2023 - present)
+- Built and maintained REST APIs in Python/FastAPI for an internal billing
+  system serving ~50 internal users.
+- Wrote SQL migrations and queries against a PostgreSQL database.
+- Fixed bugs in a Celery-based background job pipeline.
+- Participated in on-call rotation for the billing service.
+
+Backend Engineering Intern - Company B (Jun 2022 - Aug 2022)
+- Contributed small features to an internal Django admin tool.
+- Wrote unit tests to raise coverage on a legacy module from 40% to 75%.
+
+EDUCATION
+B.S. Computer Science - State University (2023)
+
+SKILLS
+Python, FastAPI, Django, PostgreSQL, Docker, Git, Celery, REST APIs

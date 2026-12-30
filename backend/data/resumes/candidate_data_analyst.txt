@@ -1,0 +1,25 @@
+Diego Fernandez
+diego.fernandez.data@example.com | 312-555-0147
+Chicago, IL
+
+SUMMARY
+Data Analyst with 3 years of experience in SQL-heavy analytics, dashboarding,
+and lightweight statistical analysis for a mid-size e-commerce company.
+
+EXPERIENCE
+Data Analyst - Company A (Jan 2022 - present)
+- Own weekly and monthly reporting for the marketing and merchandising teams
+  using SQL and Looker.
+- Built a churn-prediction dashboard using a logistic regression model in
+  Python (scikit-learn) with ~78% accuracy.
+- Partnered with product managers to define and track activation metrics.
+
+Business Intelligence Intern - Company D (Jun 2021 - Dec 2021)
+- Automated a manual weekly reporting process using Python and cron, saving
+  roughly 5 hours/week of analyst time.
+
+EDUCATION
+B.A. Economics - Riverside College (2021)
+
+SKILLS
+SQL, Python, pandas, scikit-learn, Looker, Tableau, A/B testing, Statistics

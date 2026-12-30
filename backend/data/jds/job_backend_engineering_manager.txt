@@ -1,0 +1,18 @@
+Engineering Manager, Backend
+
+Department: Engineering
+We're looking for an Engineering Manager to lead a backend team of 5-7
+engineers, balancing people management with enough technical depth to
+guide architectural decisions.
+
+Responsibilities:
+- Manage and grow a team of backend engineers
+- Own delivery for the team's roadmap
+- Partner with senior/staff engineers on technical direction
+- Run performance reviews, 1:1s, and hiring for the team
+
+Requirements:
+- 6+ years of engineering experience, including some people-management or
+  strong technical leadership experience
+- Strong backend engineering background (Python preferred)
+- Experience giving feedback and growing engineers' careers

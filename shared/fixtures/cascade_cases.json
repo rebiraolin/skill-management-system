@@ -1,0 +1,135 @@
+{
+  "description": "Cross-language cascade contract. The backend (skill_analysis/cascade.py: apply_cascade / apply_batch_cascade) is the persistence authority; the frontend (src/lib/cascadePreview.js: previewCascade / previewBatchCascade) renders the preview. Both MUST agree on final levels and conflict detection for every case here, otherwise an employee sees a preview that disagrees with what gets saved. Run by backend/tests/test_cascade_contract.py and frontend/src/lib/cascadeContract.test.js - add a case to BOTH sides' expectations by editing only this file.",
+  "graph": {
+    "nodes": [
+      { "key": "a", "label": "A" },
+      { "key": "b", "label": "B" },
+      { "key": "c", "label": "C" },
+      { "key": "d", "label": "D" },
+      { "key": "e", "label": "E" },
+      { "key": "core", "label": "Core" },
+      { "key": "git", "label": "Git" }
+    ],
+    "links": [
+      { "source": "a", "target": "b", "kind": "requires", "required_level": 2 },
+      { "source": "b", "target": "c", "kind": "requires", "required_level": 3 },
+      { "source": "d", "target": "c", "kind": "requires", "required_level": 1 },
+      { "source": "c", "target": "e", "kind": "related", "required_level": 5 }
+    ],
+    "aspects": [
+      { "parent": "core", "aspect": "git", "weight": 1.0 }
+    ],
+    "topo_order": ["a", "core", "d", "e", "git", "b", "c"]
+  },
+  "single_cases": [
+    {
+      "name": "setting a skill bumps short prerequisites transitively",
+      "levels": { "a": 1 },
+      "skill": "c",
+      "new_level": 3,
+      "expect_final": { "a": 2, "b": 3, "c": 3, "d": 1 },
+      "expect_changes": {
+        "c": { "new_level": 3, "is_direct": true },
+        "b": { "new_level": 3, "is_direct": false },
+        "a": { "new_level": 2, "is_direct": false },
+        "d": { "new_level": 1, "is_direct": false }
+      }
+    },
+    {
+      "name": "removing a skill removes unmet dependents transitively",
+      "levels": { "a": 2, "b": 3, "c": 3 },
+      "skill": "b",
+      "new_level": 0,
+      "expect_final": { "a": 2 },
+      "expect_changes": {
+        "b": { "new_level": 0, "is_direct": true },
+        "c": { "new_level": 0, "is_direct": false }
+      }
+    },
+    {
+      "name": "lowering a skill drops dependents and re-bumps prerequisites",
+      "levels": { "a": 2, "b": 3, "c": 3 },
+      "skill": "a",
+      "new_level": 1,
+      "expect_final": { "a": 1 },
+      "expect_changes": {
+        "a": { "new_level": 1, "is_direct": true },
+        "b": { "new_level": 0, "is_direct": false },
+        "c": { "new_level": 0, "is_direct": false }
+      }
+    },
+    {
+      "name": "related edges never cascade",
+      "levels": { "c": 1 },
+      "skill": "c",
+      "new_level": 3,
+      "expect_final": { "a": 2, "b": 3, "c": 3, "d": 1 },
+      "expect_changes": {
+        "c": { "new_level": 3, "is_direct": true },
+        "b": { "new_level": 3, "is_direct": false },
+        "a": { "new_level": 2, "is_direct": false },
+        "d": { "new_level": 1, "is_direct": false }
+      },
+      "expect_untouched": ["e"]
+    },
+    {
+      "name": "setting the same level is a no-op",
+      "levels": { "a": 2 },
+      "skill": "a",
+      "new_level": 2,
+      "expect_final": { "a": 2 },
+      "expect_changes": {}
+    }
+  ],
+  "batch_cases": [
+    {
+      "name": "draft folds in prerequisite order",
+      "levels": { "a": 1 },
+      "edits": { "c": 3 },
+      "expect_final": { "a": 2, "b": 3, "c": 3, "d": 1 },
+      "expect_conflicts": []
+    },
+    {
+      "name": "removal in a draft folds downstream",
+      "levels": { "a": 2, "b": 3, "c": 3 },
+      "edits": { "b": 0 },
+      "expect_final": { "a": 2 },
+      "expect_conflicts": []
+    },
+    {
+      "name": "lowering in a draft folds downstream",
+      "levels": { "a": 2, "b": 3, "c": 3 },
+      "edits": { "a": 1 },
+      "expect_final": { "a": 1 },
+      "expect_conflicts": []
+    },
+    {
+      "name": "contradictory draft is reported, not applied",
+      "levels": { "a": 2, "b": 3 },
+      "edits": { "a": 1, "b": 3 },
+      "expect_final": { "a": 2, "b": 3 },
+      "expect_conflicts": [{ "skill": "a", "requested": 1, "final": 2 }]
+    },
+    {
+      "name": "re-saving the current level is a no-op",
+      "levels": { "a": 2 },
+      "edits": { "a": 2 },
+      "expect_final": { "a": 2 },
+      "expect_conflicts": []
+    }
+  ],
+  "invalid_cases": [
+    {
+      "name": "unknown skill in a draft is rejected",
+      "levels": {},
+      "edits": { "zzz": 1 },
+      "expect_error_contains": "Unknown skills"
+    },
+    {
+      "name": "aspect-derived parent cannot be set directly",
+      "levels": {},
+      "edits": { "core": 3 },
+      "expect_error_contains": "have aspects"
+    }
+  ]
+}

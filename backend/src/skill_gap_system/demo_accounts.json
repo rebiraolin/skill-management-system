@@ -1,0 +1,282 @@
+{
+ "employee": {
+  "employee": {
+   "id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+   "full_name": "Nardos Hailu",
+   "email": "employee060@example.com",
+   "user_type": "employee",
+   "target_role_id": "1396e10b-7361-42fc-83c0-9238bbf779fb",
+   "resume_document_id": null,
+   "bio": "Nardos Hailu joined Acme R&D as DevOps Engineer (General) and works from Addis Ababa with 7 years of experience. Working toward Senior Python and AI Developer. Focus: Microsoft Azure, CI/CD Pipelines, Kubernetes.",
+   "location": "Addis Ababa, Ethiopia",
+   "linkedin_url": "https://linkedin.com/in/employee060-acme",
+   "created_at": "2026-12-30T15:16:20.118644+00:00",
+   "updated_at": "2026-12-30T15:16:44.890194+00:00",
+   "demo_view_as": null,
+   "onboarding_completed": false,
+   "onboarding_checklist_dismissed": false
+  },
+  "rows": {
+   "employee_skills": [
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "38af1617-7b5e-4385-805f-1549f9762a09",
+     "level": 3.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "87672f14-b9a6-4181-986a-c55037c753a8",
+     "level": 3.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "b7c9c22e-4e3a-4c6a-a5f2-efc2ff0793e8",
+     "level": 3.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "12267aa3-4e89-4ce5-b6fd-9630a894f243",
+     "level": 2.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "158b90d2-0014-4b32-bb1c-a9d8358bd5b3",
+     "level": 2.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "de81f8f5-a1af-41e4-89ef-754b9ec5b695",
+     "level": 2.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "8ff562f3-4109-4f9b-be54-29a824237efe",
+     "level": 2.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "62273928-3588-4f90-83b7-cf40264db675",
+     "level": 2.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "8185828b-4ddb-420a-bc6e-a7cdfb4d702b",
+     "level": 2.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "b02128c2-e87c-4229-a3de-6025ffa4451a",
+     "level": 3.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "dbe6cc6c-8d05-4eaf-a81a-a267ec29edb7",
+     "level": 3.0,
+     "source": "cascade",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "b8ad3db1-d963-460e-8bee-86f602caa3d2",
+     "level": 2.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "164734bb-1226-4ed3-bdb1-e4649005da1e",
+     "level": 2.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "ade967be-133e-4c37-b68f-9d84bffb908a",
+     "level": 3.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "65e68dd5-0d65-4d8f-a955-09c8e80551b6",
+     "level": 2.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "68ff20b3-b5cc-4b4b-88d3-eb0e4df735bc",
+     "level": 3.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "413ef5aa-e866-48d3-9575-92eb4664aa77",
+     "level": 3.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    },
+    {
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "skill_id": "8025ee77-e1a2-4048-9521-80a6f9489dd7",
+     "level": 3.0,
+     "source": "self_assessed",
+     "created_at": "2026-12-30T15:16:50.554921+00:00",
+     "updated_at": "2026-12-30T15:16:50.554921+00:00"
+    }
+   ],
+   "employee_aspect_levels": [],
+   "employee_plan_selections": [],
+   "employee_experience": [
+    {
+     "id": "a503366b-870d-415e-8048-134fd10dfafe",
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "company": "EagleLion System Technology",
+     "job_title": "DevOps Engineer (General)",
+     "start_date": "2019-07-01",
+     "end_date": "2024-06-30",
+     "description": "Built and operated services around Microsoft Azure and CI/CD Pipelines; shared on-call ownership.",
+     "sort_order": 0,
+     "created_at": "2026-12-30T15:16:57.441792+00:00",
+     "updated_at": "2026-12-30T15:16:57.441792+00:00"
+    },
+    {
+     "id": "b59079f7-3685-4222-8cec-8b6b6446279a",
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "company": "Acme",
+     "job_title": "DevOps Engineer (General)",
+     "start_date": "2024-07-01",
+     "end_date": null,
+     "description": "Member of the Acme R&D department as DevOps Engineer (General).",
+     "sort_order": 1,
+     "created_at": "2026-12-30T15:16:57.441792+00:00",
+     "updated_at": "2026-12-30T15:16:57.441792+00:00"
+    }
+   ],
+   "employee_education": [
+    {
+     "id": "5d49981c-83c9-4d4e-bce7-afcd7c63856a",
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "institution": "Hawassa University",
+     "degree": "Bachelor of Science",
+     "field_of_study": "Artificial Intelligence",
+     "start_date": "2014-09-01",
+     "end_date": null,
+     "sort_order": 0,
+     "created_at": "2026-12-30T15:16:58.999234+00:00",
+     "updated_at": "2026-12-30T15:16:58.999234+00:00"
+    }
+   ],
+   "employee_certifications": [
+    {
+     "id": "b9042b40-a2ad-4b02-b626-a440433e5866",
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "name": "AWS Certified Solutions Architect - Associate",
+     "issuer": "Amazon Web Services",
+     "issue_date": "2021-01-15",
+     "expiry_date": "2024-01-15",
+     "credential_id": "Acme-060-1",
+     "credential_url": null,
+     "sort_order": 0,
+     "created_at": "2026-12-30T15:16:59.601337+00:00",
+     "updated_at": "2026-12-30T15:16:59.601337+00:00"
+    },
+    {
+     "id": "4f165ca4-2d3d-4359-85f9-d23d144077ac",
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "name": "Microsoft Certified: Azure Fundamentals",
+     "issuer": "Microsoft",
+     "issue_date": "2021-01-15",
+     "expiry_date": "2024-01-15",
+     "credential_id": "Acme-060-2",
+     "credential_url": null,
+     "sort_order": 1,
+     "created_at": "2026-12-30T15:16:59.601337+00:00",
+     "updated_at": "2026-12-30T15:16:59.601337+00:00"
+    }
+   ],
+   "employee_publications": [],
+   "employee_awards": [],
+   "employee_achievements": [
+    {
+     "id": "97094315-c703-440a-ba65-62a91326f9fd",
+     "employee_id": "6cff536c-fb47-4d7f-aadc-46e26398f3f3",
+     "title": "Drove a cost-saving cleanup",
+     "description": "Retired idle resources and cut the monthly bill noticeably.",
+     "context": "At Acme",
+     "date": "2025-11-01",
+     "sort_order": 0,
+     "created_at": "2026-12-30T15:17:00.719803+00:00",
+     "updated_at": "2026-12-30T15:17:00.719803+00:00"
+    }
+   ]
+  }
+ },
+ "lnd": {
+  "employee": {
+   "id": "43f77186-5faf-4794-8724-c2f7f6d0c3f0",
+   "full_name": "Selam Worku",
+   "email": "training.team@example.com",
+   "user_type": "lnd",
+   "target_role_id": null,
+   "resume_document_id": null,
+   "bio": null,
+   "location": null,
+   "linkedin_url": null,
+   "created_at": "2026-12-30T15:19:43.129872+00:00",
+   "updated_at": "2026-12-30T15:19:43.394665+00:00",
+   "demo_view_as": null,
+   "onboarding_completed": false,
+   "onboarding_checklist_dismissed": false
+  },
+  "rows": {
+   "employee_skills": [],
+   "employee_aspect_levels": [],
+   "employee_plan_selections": [],
+   "employee_experience": [],
+   "employee_education": [],
+   "employee_certifications": [],
+   "employee_publications": [],
+   "employee_awards": [],
+   "employee_achievements": []
+  }
+ }
+}

@@ -1,0 +1,297 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/* React Aria overlays set data-entering / data-exiting while their
+   mount/unmount transitions run. Without these variants every
+   `entering:animate-in`-style class in the ui/ primitives was silently
+   dropped by Tailwind (unknown variant = no CSS emitted). */
+@custom-variant entering (&:is([data-entering], [data-entering] *));
+@custom-variant exiting (&:is([data-exiting], [data-exiting] *));
+
+/* ============================================================
+   shadcn/ui theme, semantic variables (light + dark).
+   Values follow the standard shadcn zinc/nova look; the preset
+   CLI (npx shadcn init --preset b1x9M8ZeJW) can replace this
+   :root/.dark block with the exact preset palette without any
+   other change, everything below reads these variables.
+   ============================================================ */
+
+:root {
+  --radius: 0.625rem;
+
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.141 0.005 285.823);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.141 0.005 285.823);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.141 0.005 285.823);
+  --primary: #ff694b;
+  --primary-foreground: #fff;
+  /* Radar ink: deliberately darker than primary in light mode so filled
+     areas read clearly on white cards; primary itself after dark. */
+  --radar: #cf4527;
+  /* Darkened for higher card/page contrast, was 0.967 / 0.92 */
+  --secondary: oklch(0.937 0.004 286.375);
+  --secondary-foreground: oklch(0.15 0.006 285.885);
+  --muted: oklch(0.935 0.005 286.375);
+  --muted-foreground: oklch(0.552 0.016 285.938);
+  --accent: oklch(0.935 0.005 286.375);
+  --accent-foreground: oklch(0.15 0.006 285.885);
+  --destructive: oklch(0.604 0.231 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(0.88 0.006 286.32);
+  --input: oklch(0.88 0.006 286.32);
+  --ring: oklch(0.705 0.015 286.067);
+
+  /* Slightly stronger shadow token for light mode, consumed by Tailwind shadow utilities. */
+  --shadow-sm:
+    0 1px 3px 0 oklch(0.141 0.005 285.823 / 0.08),
+    0 1px 2px -1px oklch(0.141 0.005 285.823 / 0.08);
+  --shadow:
+    0 4px 10px -1px oklch(0.141 0.005 285.823 / 0.1),
+    0 2px 6px -2px oklch(0.141 0.005 285.823 / 0.1);
+  --shadow-md:
+    0 6px 16px -2px oklch(0.141 0.005 285.823 / 0.12),
+    0 3px 8px -3px oklch(0.141 0.005 285.823 / 0.1);
+
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+}
+
+.dark {
+  --background: oklch(0.141 0.005 285.823);
+  --foreground: oklch(0.985 0 0);
+  --card: oklch(0.21 0.006 285.885);
+  --card-foreground: oklch(0.985 0 0);
+  --popover: oklch(0.21 0.006 285.885);
+  --popover-foreground: oklch(0.985 0 0);
+  --primary: #ff694b;
+  --primary-foreground: #26201d;
+  --radar: #ff694b;
+  --secondary: oklch(0.274 0.006 286.033);
+  --secondary-foreground: oklch(0.985 0 0);
+  --muted: oklch(0.274 0.006 286.033);
+  --muted-foreground: oklch(0.705 0.015 286.067);
+  --accent: oklch(0.274 0.006 286.033);
+  --accent-foreground: oklch(0.985 0 0);
+  --destructive: oklch(0.704 0.191 22.216);
+  --destructive-foreground: oklch(0.985 0 0);
+  --border: oklch(1 0 0 / 13%);
+  --input: oklch(1 0 0 / 16%);
+  --ring: oklch(0.552 0.016 285.938);
+
+  --shadow-sm:
+    0 1px 3px 0 oklch(0 0 0 / 0.25), 0 1px 2px -1px oklch(0 0 0 / 0.25);
+  --shadow:
+    0 4px 10px -1px oklch(0 0 0 / 0.35), 0 2px 6px -2px oklch(0 0 0 / 0.3);
+  --shadow-md:
+    0 8px 20px -2px oklch(0 0 0 / 0.4), 0 4px 10px -3px oklch(0 0 0 / 0.35);
+
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+}
+
+@theme inline {
+  /* Semantic tokens -> utilities */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+
+  --shadow-sm: var(--shadow-sm);
+  --shadow: var(--shadow);
+  --shadow-md: var(--shadow-md);
+
+  --font-sans: ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Motion tokens (used by the app frame and the graph side panel). */
+  --animate-rise-in: rise-in 0.4s cubic-bezier(0.22, 0.9, 0.3, 1) backwards;
+  --animate-fade-in: fade-in 0.25s ease backwards;
+  --animate-panel-in: panel-in 0.5s cubic-bezier(0.22, 1.35, 0.36, 1) backwards;
+  --animate-pop: pop 0.3s cubic-bezier(0.34, 1.8, 0.64, 1);
+}
+
+@keyframes rise-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+@keyframes panel-in {
+  from {
+    opacity: 0;
+    transform: translateY(16px) scale(0.99);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+@keyframes pop {
+  from {
+    transform: scale(1.35);
+  }
+  to {
+    transform: scale(1);
+  }
+}
+
+/* ------------------------------------------------------------
+   BASE
+   ------------------------------------------------------------ */
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html,
+  body {
+    width: 100%;
+    height: 100%;
+    /* `clip`, not `hidden`: hidden still allows PROGRAMMATIC scrolling
+       (focus-scroll), which let a stray absolutely-positioned element grow
+       the document and scroll the whole window, showing white body below
+       the app. clip is not a scroll container at all - the root can never
+       move. All real scrolling happens in inner containers. */
+    overflow: clip;
+  }
+
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--font-sans);
+    font-size: 14px;
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  #root {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+  }
+
+  .app-layout {
+    display: flex;
+    flex: 1;
+    min-height: 0;
+  }
+
+  .authenticated-app {
+    display: flex;
+    flex-direction: column;
+    width: 100vw;
+    height: 100vh;
+    animation: fade-in 0.3s ease backwards;
+  }
+
+  /* Graph canvas: blueprint grid on the card surface */
+  #app {
+    position: relative;
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    background:
+      linear-gradient(
+        color-mix(in oklab, var(--muted-foreground) 10%, transparent) 1px,
+        transparent 1px
+      ),
+      linear-gradient(
+        90deg,
+        color-mix(in oklab, var(--muted-foreground) 10%, transparent) 1px,
+        transparent 1px
+      ),
+      var(--card);
+    background-size: 24px 24px;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background: color-mix(in oklab, var(--primary) 22%, transparent);
+    color: var(--foreground);
+  }
+
+  /* Console scrollbars */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border) transparent;
+  }
+
+  .full-height {
+    height: 100% !important;
+  }
+
+  /* Square status LEDs / markers */
+  .icon {
+    flex-shrink: 0;
+    display: inline-block;
+    vertical-align: -0.175em;
+  }
+
+  @media (max-width: 880px) {
+    .app-layout {
+      overflow: hidden;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+} /* end @layer base */

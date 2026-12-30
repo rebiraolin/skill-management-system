@@ -1,0 +1,25 @@
+Sam O'Connor
+sam.oconnor.design@example.com | 512-555-0176
+Austin, TX | linkedin.com/in/samoconnordesign
+
+SUMMARY
+Product Designer with 5 years of experience across B2B and consumer
+products, from early-stage discovery through shipped, polished UI.
+
+EXPERIENCE
+Product Designer - Company A (Aug 2021 - present)
+- Own end-to-end design for the onboarding and billing surfaces of a B2B
+  analytics product.
+- Run 2-3 user interviews per week during discovery phases.
+- Partner directly with a PM and 4 engineers on a cross-functional squad.
+
+Product Designer - Company F (Jul 2019 - Jul 2021)
+- Designed core flows for a consumer fitness app (1M+ downloads).
+- Built and maintained the app's first formal design system in Figma.
+
+EDUCATION
+B.F.A. Graphic Design - Hilltop Art Institute (2019)
+
+SKILLS
+Figma, User Research, Prototyping, Design Systems, Interaction Design,
+Usability Testing

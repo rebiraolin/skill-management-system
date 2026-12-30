@@ -1,0 +1,130 @@
+import {
+  ArrowLeftRight,
+  Award,
+  BadgeCheck,
+  BookOpen,
+  Briefcase,
+  BriefcaseBusiness,
+  Building2,
+  ChartColumn,
+  ChartPie,
+  Check,
+  ChevronDown,
+  CircleAlert,
+  CircleCheck,
+  ExternalLink,
+  File,
+  FileText,
+  FlaskConical,
+  Gauge,
+  GraduationCap,
+  LayoutDashboard,
+  Link2,
+  ListOrdered,
+  Lock,
+  LogIn,
+  LogOut,
+  Mail,
+  MapPin,
+  Network,
+  Play,
+  Plus,
+  Puzzle,
+  Save,
+  ScrollText,
+  Search,
+  Shield,
+  Sparkles,
+  SquarePen,
+  Star,
+  Tags,
+  Target,
+  Trash2,
+  TrendingUp,
+  TriangleAlert,
+  Trophy,
+  Upload,
+  User,
+  UserPlus,
+  UserRound,
+  Users,
+  X,
+  Zap,
+  Hand,
+} from "lucide-react";
+
+/* Shim preserving the legacy { name, size, className } API on top of
+   lucide-react. Call sites migrate to direct lucide imports as pages
+   are rebuilt; this file is deleted once the last <Icon> is gone. */
+const ICONS = {
+  admin: Shield,
+  achievement: Trophy,
+  alert: CircleAlert,
+  award: Award,
+  bio: ScrollText,
+  briefcase: Briefcase,
+  category: Tags,
+  certificate: BadgeCheck,
+  chart: ChartColumn,
+  check: Check,
+  checkCircle: CircleCheck,
+  chevronDown: ChevronDown,
+  close: X,
+  demand: TrendingUp,
+  distribution: ChartPie,
+  edit: SquarePen,
+  education: GraduationCap,
+  external: ExternalLink,
+  file: File,
+  flask: FlaskConical,
+  gauge: Gauge,
+  graph: Network,
+  leverage: Zap,
+  link: Link2,
+  location: MapPin,
+  lock: Lock,
+  login: LogIn,
+  logout: LogOut,
+  mail: Mail,
+  mobility: ArrowLeftRight,
+  overview: LayoutDashboard,
+  play: Play,
+  plus: Plus,
+  priority: ListOrdered,
+  profile: UserRound,
+  publication: BookOpen,
+  resume: FileText,
+  risk: TriangleAlert,
+  role: BriefcaseBusiness,
+  save: Save,
+  search: Search,
+  signup: UserPlus,
+  skill: Puzzle,
+  sparkles: Sparkles,
+  strength: Star,
+  target: Target,
+  trash: Trash2,
+  upload: Upload,
+  user: User,
+  userPlus: UserPlus,
+  users: Users,
+  work: Building2,
+  hand: Hand,
+};
+
+export default function Icon({ name, size = 14, className = "" }) {
+  const Cmp = ICONS[name];
+  if (!Cmp) {
+    if (import.meta.env.DEV) console.warn(`Icon: unknown name "${name}"`);
+    return null;
+  }
+  return (
+    <Cmp
+      className={`icon ${className}`.trim()}
+      width={size}
+      height={size}
+      aria-hidden="true"
+      focusable="false"
+    />
+  );
+}

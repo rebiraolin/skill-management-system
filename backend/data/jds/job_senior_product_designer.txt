@@ -1,0 +1,18 @@
+Senior Product Designer
+
+Department: Design
+We're looking for a Senior Product Designer to lead design for a major
+product area, set interaction patterns other designers will build on, and
+mentor product designers across the team.
+
+Responsibilities:
+- Lead end-to-end design for a major product area
+- Define and evolve interaction patterns used across the design system
+- Mentor product designers and give structured design critique
+- Partner with PM and engineering leads on product strategy
+
+Requirements:
+- 5+ years of product design experience
+- Strong portfolio showing end-to-end ownership of complex flows
+- Experience mentoring other designers
+- Deep familiarity with Figma and modern design systems practice

@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+.env
+.DS_Store
+*.log
+
+# Local docker volume data (not the code, just the runtime state)
+db_data/
+
+# Holds the demo password
+data/fake_employees.json

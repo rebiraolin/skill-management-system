@@ -1,0 +1,17 @@
+Full-Stack Engineer
+
+Department: Engineering
+We're looking for a Full-Stack Engineer to work across our Python/FastAPI
+backend and React frontend, shipping complete features end-to-end for our
+internal tools platform.
+
+Responsibilities:
+- Build features spanning backend APIs and frontend UI
+- Collaborate closely with design and product on internal tooling
+- Improve developer experience for other engineering teams
+
+Requirements:
+- 3+ years of backend experience (Python preferred)
+- Working familiarity with React/TypeScript, or strong willingness and
+  aptitude to learn frontend development
+- Experience with REST APIs and relational databases

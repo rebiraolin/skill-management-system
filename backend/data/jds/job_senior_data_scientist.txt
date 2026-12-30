@@ -1,0 +1,18 @@
+Senior Data Scientist
+
+Department: Data
+We're looking for a Senior Data Scientist to lead modeling work for
+retention and growth, partnering closely with analytics and product teams
+to turn ambiguous questions into rigorous, production-ready models.
+
+Responsibilities:
+- Design and own predictive models (e.g. churn, LTV) end-to-end
+- Partner with engineering to productionize models
+- Mentor analysts on statistical rigor and experiment design
+- Present findings and recommendations directly to leadership
+
+Requirements:
+- 5+ years of experience in data science or applied statistics
+- Strong Python (pandas, scikit-learn) and SQL skills
+- Experience taking models from prototype to production
+- Strong communication skills with non-technical stakeholders
