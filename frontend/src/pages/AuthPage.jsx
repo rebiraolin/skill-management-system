@@ -611,7 +611,8 @@ export default function AuthPage({
           {isTabMode && isPublicDemo && (
             <DemoStart />
           )}
-          {isTabMode && (
+          {/* New accounts are switched off in the public demo's database. */}
+          {isTabMode && !isPublicDemo && (
             <WorkspaceTabs
               tabs={[
                 { id: "login", label: "Login", icon: "login" },

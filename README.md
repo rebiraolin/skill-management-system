@@ -1,5 +1,7 @@
 # Skill Management System
 
+**[Try the live demo](https://skill-management-system-zeta.vercel.app)** (no account needed)
+
 A web app that answers two questions for a company:
 
 - **An employee:** what am I missing for the role I want, and what should I learn first?
