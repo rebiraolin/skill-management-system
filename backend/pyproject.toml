@@ -29,6 +29,9 @@ postgres = ["psycopg[binary]>=3.1"]
 [tool.setuptools.packages.find]
 where = ["src"]
 
+[tool.setuptools.package-data]
+skill_gap_system = ["demo_accounts.json"]
+
 [tool.vercel]
 entrypoint = "src.skill_gap_system.api.main:app"
 
